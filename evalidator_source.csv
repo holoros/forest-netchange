@@ -1,0 +1,1624 @@
+state,kind,group,acres_per_yr
+AL,loss_to,`0001 Agricultural land,5677.793480342929
+AL,loss_to,`0002 Cropland,6410.474017404001
+AL,loss_to,`0003  Pasture (improved through cultural practices),15640.153377443517
+AL,loss_to,`0004 Idle farmland,1660.8079240404309
+AL,loss_to,`0007 Maintained wildlife opening,1514.9857251445014
+AL,loss_to,`0010 Developed,6443.886216376418
+AL,loss_to,"`0011 Cultural (business, residential, other intense human activity)",18629.23905767048
+AL,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",10580.75911632474
+AL,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",392.57171450951387
+AL,loss_to,`0017 Wetland,329.5373385772997
+AL,loss_to,`0020 Forest (presnfcd is null),3285732.3003571522
+AL,loss_to,`0020 Forest (presnfcd is null),12756.632495824073
+AL,loss_to,`0020 Forest (presnfcd is null),792.7272616222097
+AL,loss_to,`0022 Noncensus water (presnfcd is null),2296.8379551096004
+AL,loss_to,`0023 Census water (presnfcd is null),1482.4558098661182
+AL,gain_from,`0001 Agricultural land,611.3095962355541
+AL,gain_from,`0002 Cropland,4068.482489624482
+AL,gain_from,`0003  Pasture (improved through cultural practices),12656.508384672063
+AL,gain_from,`0004 Idle farmland,9749.137661340734
+AL,gain_from,`0007 Maintained wildlife opening,5329.032900039344
+AL,gain_from,`0010 Developed,3146.5749882078217
+AL,gain_from,"`0011 Cultural (business, residential, other intense human activity)",9469.685364349516
+AL,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",6159.888436957991
+AL,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",12.231556609934922
+AL,gain_from,`0017 Wetland,215.36625910709338
+AL,gain_from,`0020 Forest (presnfcd is null),3288398.1824269085
+AL,gain_from,`0020 Forest (presnfcd is null),10091.826188772984
+AL,gain_from,`0020 Forest (presnfcd is null),791.6514989171312
+AL,gain_from,`0022 Noncensus water (presnfcd is null),988.8911445408957
+AL,gain_from,`0023 Census water (presnfcd is null),550.5667333641707
+AR,loss_to,`0001 Agricultural land,3215.1883208589816
+AR,loss_to,`0002 Cropland,3373.708266682474
+AR,loss_to,`0003  Pasture (improved through cultural practices),21954.61679474809
+AR,loss_to,`0004 Idle farmland,3778.6888763201077
+AR,loss_to,`0010 Developed,4218.2547619878305
+AR,loss_to,"`0011 Cultural (business, residential, other intense human activity)",12692.053015259355
+AR,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",9874.68207842632
+AR,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",30.819830339027416
+AR,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1031.1116576037348
+AR,loss_to,`0020 Forest (presnfcd is null),3723664.74841559
+AR,loss_to,`0020 Forest (presnfcd is null),100739.24276131122
+AR,loss_to,`0020 Forest (presnfcd is null),6491.691019674922
+AR,loss_to,`0022 Noncensus water (presnfcd is null),1395.50649458417
+AR,loss_to,`0023 Census water (presnfcd is null),1886.7580914915488
+AR,loss_to,`0023 Census water (presnfcd is null),133.3936996814295
+AR,gain_from,`0001 Agricultural land,280.798570801347
+AR,gain_from,`0002 Cropland,10871.70321300774
+AR,gain_from,`0003  Pasture (improved through cultural practices),14499.281920765068
+AR,gain_from,`0004 Idle farmland,6865.122667369056
+AR,gain_from,`0004 Idle farmland,862.0460601375181
+AR,gain_from,`0007 Maintained wildlife opening,4980.055946436454
+AR,gain_from,`0009 Rangeland,62.54958889646426
+AR,gain_from,`0010 Developed,573.7303127801863
+AR,gain_from,"`0011 Cultural (business, residential, other intense human activity)",3883.85633555647
+AR,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",8942.761587562341
+AR,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",9.242243743966792
+AR,gain_from,`0020 Forest (presnfcd is null),3724233.333197407
+AR,gain_from,`0020 Forest (presnfcd is null),100853.67016350545
+AR,gain_from,`0020 Forest (presnfcd is null),5808.678835662966
+AR,gain_from,`0022 Noncensus water (presnfcd is null),1581.9109299497804
+AR,gain_from,`0023 Census water (presnfcd is null),156.44541573033882
+AZ,loss_to,`0007 Maintained wildlife opening,567.4542946331816
+AZ,loss_to,`0009 Rangeland,400.6152032888439
+AZ,loss_to,`0009 Rangeland,1783.1275348373485
+AZ,loss_to,`0009 Rangeland,67997.19181330102
+AZ,loss_to,`0010 Developed,347.2313959746111
+AZ,loss_to,`0010 Developed,159.56099305441117
+AZ,loss_to,"`0011 Cultural (business, residential, other intense human activity)",1073.1448338095954
+AZ,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",30.169380897333625
+AZ,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",963.821327028334
+AZ,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1006.9219486683908
+AZ,loss_to,`0016 Nonvegetated,311.93212307451984
+AZ,loss_to,`0019 Nonforest,720.0672220480802
+AZ,loss_to,`0020 Forest (presnfcd is null),299081.0164936286
+AZ,loss_to,`0020 Forest (presnfcd is null),163459.96224287164
+AZ,loss_to,`0020 Forest (presnfcd is null),1340099.4237304432
+AZ,loss_to,`0023 Census water (presnfcd is null),161.53977272727272
+AZ,gain_from,`0001 Agricultural land,9.490894902307081
+AZ,gain_from,`0009 Rangeland,288.27324478178366
+AZ,gain_from,`0009 Rangeland,5210.810890966807
+AZ,gain_from,`0009 Rangeland,57510.26038494695
+AZ,gain_from,`0010 Developed,22.130124535677233
+AZ,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",104.21270494113254
+AZ,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",250.4180501764618
+AZ,gain_from,`0019 Nonforest,560.1225888066172
+AZ,gain_from,`0020 Forest (presnfcd is null),293735.37646622135
+AZ,gain_from,`0020 Forest (presnfcd is null),167163.49098974306
+AZ,gain_from,`0020 Forest (presnfcd is null),1341741.535010979
+AZ,gain_from,`0021 Nonforest (presnfcd is null),79.4082359252012
+AZ,gain_from,`0021 Nonforest (presnfcd is null),644.2054670854889
+AZ,gain_from,`0021 Nonforest (presnfcd is null),10598.128812780767
+AZ,gain_from,`0022 Noncensus water (presnfcd is null),64.85717410460313
+AZ,gain_from,`0023 Census water (presnfcd is null),606.2082676722589
+CA,loss_to,`0001 Agricultural land,56.279734971053806
+CA,loss_to,`0001 Agricultural land,132.40296265787993
+CA,loss_to,`0003  Pasture (improved through cultural practices),562.5354359174573
+CA,loss_to,`0003  Pasture (improved through cultural practices),1597.5847884931522
+CA,loss_to,`0009 Rangeland,10256.947062061647
+CA,loss_to,`0009 Rangeland,15188.774187993637
+CA,loss_to,`0009 Rangeland,46079.054476906356
+CA,loss_to,`0010 Developed,314.5963247339548
+CA,loss_to,`0010 Developed,587.1356045480798
+CA,loss_to,`0010 Developed,456.06938050391466
+CA,loss_to,"`0011 Cultural (business, residential, other intense human activity)",2518.05903240895
+CA,loss_to,"`0011 Cultural (business, residential, other intense human activity)",182.8647667005869
+CA,loss_to,"`0011 Cultural (business, residential, other intense human activity)",3819.8562494135754
+CA,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",3715.4680157436183
+CA,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",553.9884674652542
+CA,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",1103.2897351005308
+CA,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1599.7668456470929
+CA,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",556.8024596572378
+CA,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",3448.875601078993
+CA,loss_to,`0016 Nonvegetated,391.06599372177294
+CA,loss_to,`0016 Nonvegetated,1048.323254979153
+CA,loss_to,`0016 Nonvegetated,578.3235269593245
+CA,loss_to,`0017 Wetland,16.6518415655264
+CA,loss_to,`0017 Wetland,80.1627885711415
+CA,loss_to,`0019 Nonforest,1706.1386134261954
+CA,loss_to,`0019 Nonforest,4455.126034451805
+CA,loss_to,`0019 Nonforest,6215.852378611613
+CA,loss_to,`0020 Forest (presnfcd is null),1578699.6487677686
+CA,loss_to,`0020 Forest (presnfcd is null),585192.4384717793
+CA,loss_to,`0020 Forest (presnfcd is null),810003.4805537768
+CA,loss_to,`0022 Noncensus water (presnfcd is null),1257.8645674954896
+CA,loss_to,`0022 Noncensus water (presnfcd is null),426.5034305314925
+CA,loss_to,`0022 Noncensus water (presnfcd is null),805.6121335294804
+CA,loss_to,`0023 Census water (presnfcd is null),17.842115225042637
+CA,loss_to,`0023 Census water (presnfcd is null),69.46559367123051
+CA,gain_from,`0002 Cropland,83.30911408151756
+CA,gain_from,`0002 Cropland,224.18029402622315
+CA,gain_from,`0003  Pasture (improved through cultural practices),299.44000397316125
+CA,gain_from,`0003  Pasture (improved through cultural practices),192.56970655697913
+CA,gain_from,`0004 Idle farmland,0.5040590025806365
+CA,gain_from,`0009 Rangeland,5838.627133534027
+CA,gain_from,`0009 Rangeland,5168.612537038734
+CA,gain_from,`0009 Rangeland,29539.116706260076
+CA,gain_from,`0010 Developed,322.31079759875564
+CA,gain_from,`0010 Developed,155.44954935875225
+CA,gain_from,"`0011 Cultural (business, residential, other intense human activity)",1348.9536828342618
+CA,gain_from,"`0011 Cultural (business, residential, other intense human activity)",0.6124778740834121
+CA,gain_from,"`0011 Cultural (business, residential, other intense human activity)",779.0333755750506
+CA,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",4259.550566930491
+CA,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",438.8365497466234
+CA,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",820.2963386638038
+CA,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",284.3515841624434
+CA,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1236.7758456888005
+CA,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",99.83558757671314
+CA,gain_from,`0016 Nonvegetated,831.5781455517567
+CA,gain_from,`0016 Nonvegetated,68.99274031237495
+CA,gain_from,`0016 Nonvegetated,612.7188670264433
+CA,gain_from,`0017 Wetland,93.79300670179204
+CA,gain_from,`0017 Wetland,406.7384773599144
+CA,gain_from,`0018 Beach,67.63104726877643
+CA,gain_from,`0019 Nonforest,3542.8937124932245
+CA,gain_from,`0019 Nonforest,4166.620876390919
+CA,gain_from,`0019 Nonforest,16067.603241941777
+CA,gain_from,`0020 Forest (presnfcd is null),1566424.4539307577
+CA,gain_from,`0020 Forest (presnfcd is null),618781.5449734746
+CA,gain_from,`0020 Forest (presnfcd is null),788689.5688890925
+CA,gain_from,`0022 Noncensus water (presnfcd is null),17.622804054996884
+CA,gain_from,`0022 Noncensus water (presnfcd is null),2.24916882469228
+CA,gain_from,`0023 Census water (presnfcd is null),6.765686572321648
+CA,gain_from,`0023 Census water (presnfcd is null),43.67295065085674
+CA,gain_from,`0023 Census water (presnfcd is null),159.96129355234234
+CO,loss_to,`0001 Agricultural land,107.02987746773267
+CO,loss_to,`0003  Pasture (improved through cultural practices),974.9575967323243
+CO,loss_to,`0009 Rangeland,11478.489374119008
+CO,loss_to,`0009 Rangeland,2073.9674960021434
+CO,loss_to,`0009 Rangeland,16129.767116052948
+CO,loss_to,`0010 Developed,1215.0823532571112
+CO,loss_to,`0010 Developed,1384.8573484246062
+CO,loss_to,"`0011 Cultural (business, residential, other intense human activity)",891.2464107624525
+CO,loss_to,"`0011 Cultural (business, residential, other intense human activity)",215.52392307692307
+CO,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",995.1746765428704
+CO,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",1569.082076018218
+CO,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",300.0005601878839
+CO,loss_to,`0016 Nonvegetated,551.348727197269
+CO,loss_to,`0016 Nonvegetated,377.1215976511087
+CO,loss_to,`0017 Wetland,146.39090525022084
+CO,loss_to,`0017 Wetland,159.52173820765938
+CO,loss_to,`0020 Forest (presnfcd is null),1024764.0278556837
+CO,loss_to,`0020 Forest (presnfcd is null),271769.04059569834
+CO,loss_to,`0020 Forest (presnfcd is null),891726.3205310318
+CO,loss_to,`0022 Noncensus water (presnfcd is null),68.67845665951373
+CO,loss_to,`0022 Noncensus water (presnfcd is null),16.835957732197556
+CO,loss_to,`0022 Noncensus water (presnfcd is null),160.67894736842106
+CO,loss_to,`0023 Census water (presnfcd is null),42.90196806777452
+CO,gain_from,`0002 Cropland,227.6537258989057
+CO,gain_from,`0003  Pasture (improved through cultural practices),1024.4545517288166
+CO,gain_from,`0003  Pasture (improved through cultural practices),103.49225357142856
+CO,gain_from,`0009 Rangeland,11125.063085157788
+CO,gain_from,`0009 Rangeland,2221.2005725546624
+CO,gain_from,`0009 Rangeland,26045.4314273524
+CO,gain_from,`0010 Developed,955.1161825200804
+CO,gain_from,`0010 Developed,69.63229373484742
+CO,gain_from,"`0011 Cultural (business, residential, other intense human activity)",293.86232998331883
+CO,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",900.0421769320589
+CO,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",812.3604207457009
+CO,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",514.9366202574129
+CO,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",291.415536526939
+CO,gain_from,`0016 Nonvegetated,55.63236407300672
+CO,gain_from,`0017 Wetland,496.6327931726906
+CO,gain_from,`0020 Forest (presnfcd is null),990282.6553280958
+CO,gain_from,`0020 Forest (presnfcd is null),273016.85995452316
+CO,gain_from,`0020 Forest (presnfcd is null),924959.8736997951
+CO,gain_from,`0021 Nonforest (presnfcd is null),4770.877898077037
+CO,gain_from,`0021 Nonforest (presnfcd is null),1266.4453902767343
+CO,gain_from,`0021 Nonforest (presnfcd is null),3836.695595659481
+CO,gain_from,`0022 Noncensus water (presnfcd is null),301.07211704230747
+CO,gain_from,`0023 Census water (presnfcd is null),433.7994964522774
+CT,loss_to,`0002 Cropland,401.86104213839064
+CT,loss_to,"`0011 Cultural (business, residential, other intense human activity)",2745.4773668367516
+CT,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",1128.0037750962647
+CT,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",900.3277185975838
+CT,loss_to,`0020 Forest (presnfcd is null),243053.6631111099
+CT,loss_to,`0020 Forest (presnfcd is null),5796.584654870656
+CT,loss_to,`0022 Noncensus water (presnfcd is null),132.06358064916094
+CT,gain_from,`0003  Pasture (improved through cultural practices),213.35129895050719
+CT,gain_from,`0004 Idle farmland,2386.6711435645466
+CT,gain_from,`0007 Maintained wildlife opening,276.46951270034884
+CT,gain_from,`0010 Developed,1092.5182817017908
+CT,gain_from,`0010 Developed,207.54427236929845
+CT,gain_from,"`0011 Cultural (business, residential, other intense human activity)",1200.641121054481
+CT,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",303.01203679394155
+CT,gain_from,`0017 Wetland,1526.4845132671576
+CT,gain_from,`0020 Forest (presnfcd is null),243503.34933172533
+CT,gain_from,`0020 Forest (presnfcd is null),5346.898434255241
+CT,gain_from,`0022 Noncensus water (presnfcd is null),122.46835988368323
+DE,loss_to,`0001 Agricultural land,411.41361625799146
+DE,loss_to,`0002 Cropland,3.460359701012459
+DE,loss_to,`0003  Pasture (improved through cultural practices),173.46429191697362
+DE,loss_to,"`0011 Cultural (business, residential, other intense human activity)",320.9877151020778
+DE,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",467.3421494611772
+DE,loss_to,`0020 Forest (presnfcd is null),46373.75799415387
+DE,loss_to,`0020 Forest (presnfcd is null),1331.2676611070901
+DE,gain_from,`0002 Cropland,117.67388014056841
+DE,gain_from,`0007 Maintained wildlife opening,14.067468453619066
+DE,gain_from,"`0011 Cultural (business, residential, other intense human activity)",23.614444874249497
+DE,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",61.20579125107966
+DE,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",97.86908198702481
+DE,gain_from,`0020 Forest (presnfcd is null),46097.84908249449
+DE,gain_from,`0020 Forest (presnfcd is null),1607.1765727664697
+FL,loss_to,`0001 Agricultural land,5556.705657524628
+FL,loss_to,`0001 Agricultural land,226.49562457019823
+FL,loss_to,`0002 Cropland,3973.7875080069143
+FL,loss_to,`0003  Pasture (improved through cultural practices),20891.720299090885
+FL,loss_to,`0009 Rangeland,2604.1334916217606
+FL,loss_to,`0009 Rangeland,885.0389991718589
+FL,loss_to,`0010 Developed,3294.099255418038
+FL,loss_to,`0010 Developed,541.827328702381
+FL,loss_to,"`0011 Cultural (business, residential, other intense human activity)",31546.471807464728
+FL,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",5212.185431851965
+FL,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",241.0562736228875
+FL,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",6647.07533736139
+FL,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",4179.942387835265
+FL,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",6866.777924281497
+FL,loss_to,`0020 Forest (presnfcd is null),2306720.23741958
+FL,loss_to,`0020 Forest (presnfcd is null),265170.14201215963
+FL,loss_to,`0020 Forest (presnfcd is null),46388.28181891033
+FL,loss_to,`0022 Noncensus water (presnfcd is null),1551.757484498694
+FL,loss_to,`0022 Noncensus water (presnfcd is null),79.40647582363658
+FL,loss_to,`0023 Census water (presnfcd is null),231.3170111471904
+FL,gain_from,`0001 Agricultural land,526.436417323195
+FL,gain_from,`0002 Cropland,2849.5899808537156
+FL,gain_from,`0003  Pasture (improved through cultural practices),4532.287536447871
+FL,gain_from,`0003  Pasture (improved through cultural practices),784.1184043867461
+FL,gain_from,`0004 Idle farmland,2160.8337172752504
+FL,gain_from,`0004 Idle farmland,893.0127416845721
+FL,gain_from,`0007 Maintained wildlife opening,468.6939246357353
+FL,gain_from,`0009 Rangeland,6931.312612405441
+FL,gain_from,`0009 Rangeland,3229.1372286058595
+FL,gain_from,`0010 Developed,2476.4451248410355
+FL,gain_from,`0010 Developed,203.55896980952755
+FL,gain_from,"`0011 Cultural (business, residential, other intense human activity)",6994.011126873321
+FL,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",5932.683321271485
+FL,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",171.15378652943653
+FL,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",461.7377039959885
+FL,gain_from,`0017 Wetland,4064.690134310186
+FL,gain_from,`0017 Wetland,3200.1647412552666
+FL,gain_from,`0017 Wetland,1317.7308836569273
+FL,gain_from,`0020 Forest (presnfcd is null),2306874.0839489885
+FL,gain_from,`0020 Forest (presnfcd is null),262673.46276442497
+FL,gain_from,`0020 Forest (presnfcd is null),48731.114537236244
+FL,gain_from,`0022 Noncensus water (presnfcd is null),94.58994672155306
+FL,gain_from,`0023 Census water (presnfcd is null),37.08283422967694
+FL,gain_from,`0023 Census water (presnfcd is null),592.1574683709115
+GA,loss_to,`0001 Agricultural land,13404.07513335327
+GA,loss_to,`0002 Cropland,14712.891795840544
+GA,loss_to,`0003  Pasture (improved through cultural practices),12943.929583874513
+GA,loss_to,`0004 Idle farmland,1129.1027421397018
+GA,loss_to,`0007 Maintained wildlife opening,1477.1664960108167
+GA,loss_to,`0010 Developed,7838.952284925559
+GA,loss_to,"`0011 Cultural (business, residential, other intense human activity)",53596.60599337799
+GA,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",10136.28449845035
+GA,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",2939.7117779828504
+GA,loss_to,`0020 Forest (presnfcd is null),4650102.019595483
+GA,loss_to,`0020 Forest (presnfcd is null),121472.54096461515
+GA,loss_to,`0020 Forest (presnfcd is null),1188.313416811797
+GA,loss_to,`0022 Noncensus water (presnfcd is null),3072.94198223736
+GA,loss_to,`0023 Census water (presnfcd is null),1693.892971865672
+GA,loss_to,`0023 Census water (presnfcd is null),336.8172046710567
+GA,gain_from,`0001 Agricultural land,3023.75048821708
+GA,gain_from,`0002 Cropland,5175.299113565539
+GA,gain_from,`0003  Pasture (improved through cultural practices),3876.606274989912
+GA,gain_from,`0004 Idle farmland,9640.884255192801
+GA,gain_from,`0007 Maintained wildlife opening,5935.302929749738
+GA,gain_from,`0010 Developed,2947.2036202307995
+GA,gain_from,"`0011 Cultural (business, residential, other intense human activity)",11474.642731245225
+GA,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",6665.5848596422375
+GA,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",19.594999639911105
+GA,gain_from,`0017 Wetland,1916.6917768890744
+GA,gain_from,`0020 Forest (presnfcd is null),4649738.39561529
+GA,gain_from,`0020 Forest (presnfcd is null),121850.36860841501
+GA,gain_from,`0020 Forest (presnfcd is null),1174.1097532051529
+GA,gain_from,`0022 Noncensus water (presnfcd is null),889.5212736336237
+GA,gain_from,`0023 Census water (presnfcd is null),14.008419826934377
+IA,loss_to,`0001 Agricultural land,531.6887429328702
+IA,loss_to,`0001 Agricultural land,149.83089446309717
+IA,loss_to,`0002 Cropland,4969.134426817223
+IA,loss_to,`0002 Cropland,94.73782561281129
+IA,loss_to,`0003  Pasture (improved through cultural practices),5253.287059662344
+IA,loss_to,`0004 Idle farmland,859.6058497720508
+IA,loss_to,`0009 Rangeland,533.2821036587181
+IA,loss_to,`0010 Developed,1276.8300530491424
+IA,loss_to,"`0011 Cultural (business, residential, other intense human activity)",1644.579488545413
+IA,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",443.5724155685724
+IA,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1544.512512834932
+IA,loss_to,`0020 Forest (presnfcd is null),389057.46513759304
+IA,loss_to,`0020 Forest (presnfcd is null),14298.998775650442
+IA,loss_to,`0020 Forest (presnfcd is null),1266.9952431953157
+IA,loss_to,`0022 Noncensus water (presnfcd is null),1541.861628976337
+IA,loss_to,`0023 Census water (presnfcd is null),75.51716544495339
+IA,loss_to,`0023 Census water (presnfcd is null),76.4272251597613
+IA,gain_from,`0001 Agricultural land,515.0503484899732
+IA,gain_from,`0002 Cropland,3810.935241250747
+IA,gain_from,`0003  Pasture (improved through cultural practices),8771.626871121633
+IA,gain_from,`0004 Idle farmland,3191.4334003751314
+IA,gain_from,`0007 Maintained wildlife opening,478.7357703079113
+IA,gain_from,`0010 Developed,1485.1640653904606
+IA,gain_from,"`0011 Cultural (business, residential, other intense human activity)",801.0406492700674
+IA,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",1230.048465786858
+IA,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",0.4913869249934256
+IA,gain_from,`0017 Wetland,282.48898609639673
+IA,gain_from,`0020 Forest (presnfcd is null),387851.24867732066
+IA,gain_from,`0020 Forest (presnfcd is null),15505.215235922797
+IA,gain_from,`0020 Forest (presnfcd is null),1266.9952431953157
+IA,gain_from,`0022 Noncensus water (presnfcd is null),552.5029023878084
+IA,gain_from,`0023 Census water (presnfcd is null),125.9936644035024
+ID,loss_to,`0002 Cropland,6.770333141726963
+ID,loss_to,`0003  Pasture (improved through cultural practices),83.47825865384615
+ID,loss_to,`0009 Rangeland,5543.687039907531
+ID,loss_to,`0009 Rangeland,839.9453248148361
+ID,loss_to,`0009 Rangeland,3048.852251376514
+ID,loss_to,`0010 Developed,672.8511811789793
+ID,loss_to,"`0011 Cultural (business, residential, other intense human activity)",62.5014969773855
+ID,loss_to,"`0011 Cultural (business, residential, other intense human activity)",321.65909090909093
+ID,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",3228.0109057879035
+ID,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",13.727976946574296
+ID,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",71.45656704545453
+ID,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1154.5703547172093
+ID,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",538.157261658312
+ID,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",4.953452014082694
+ID,loss_to,`0016 Nonvegetated,306.57636148900303
+ID,loss_to,`0016 Nonvegetated,2.567089319019988
+ID,loss_to,`0017 Wetland,409.51785544985967
+ID,loss_to,`0020 Forest (presnfcd is null),1624096.435299964
+ID,loss_to,`0020 Forest (presnfcd is null),375967.92532162415
+ID,loss_to,`0020 Forest (presnfcd is null),117342.14135345435
+ID,loss_to,`0022 Noncensus water (presnfcd is null),237.68277471886927
+ID,loss_to,`0022 Noncensus water (presnfcd is null),32.68231553475767
+ID,gain_from,`0003  Pasture (improved through cultural practices),991.6369282110277
+ID,gain_from,`0009 Rangeland,24055.301829439897
+ID,gain_from,`0009 Rangeland,8724.900459155378
+ID,gain_from,`0009 Rangeland,6873.785039092816
+ID,gain_from,`0010 Developed,1523.2529726519585
+ID,gain_from,"`0011 Cultural (business, residential, other intense human activity)",0.1888456136560069
+ID,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",1072.8032688177268
+ID,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",3512.563479246128
+ID,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",295.51109492247457
+ID,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",204.36066796058438
+ID,gain_from,`0016 Nonvegetated,305.19170390890065
+ID,gain_from,`0016 Nonvegetated,283.3774766631931
+ID,gain_from,`0017 Wetland,106.87900307181397
+ID,gain_from,`0019 Nonforest,196.2358720663994
+ID,gain_from,`0019 Nonforest,457.3276292075943
+ID,gain_from,`0020 Forest (presnfcd is null),1622419.6640822394
+ID,gain_from,`0020 Forest (presnfcd is null),375362.6814255846
+ID,gain_from,`0020 Forest (presnfcd is null),119624.15646721843
+ID,gain_from,`0021 Nonforest (presnfcd is null),5733.6731813373335
+ID,gain_from,`0021 Nonforest (presnfcd is null),546.8027197073752
+ID,gain_from,`0021 Nonforest (presnfcd is null),507.5140866068541
+ID,gain_from,`0022 Noncensus water (presnfcd is null),139.04542712688942
+IL,loss_to,`0001 Agricultural land,301.48807623820375
+IL,loss_to,`0001 Agricultural land,11.081190403050941
+IL,loss_to,`0002 Cropland,4439.491318398048
+IL,loss_to,`0003  Pasture (improved through cultural practices),1790.911474223184
+IL,loss_to,`0004 Idle farmland,2698.112184933077
+IL,loss_to,`0009 Rangeland,33.13251710378835
+IL,loss_to,`0010 Developed,249.79440101776964
+IL,loss_to,`0010 Developed,16.00369838772449
+IL,loss_to,"`0011 Cultural (business, residential, other intense human activity)",2819.984238099036
+IL,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",967.1575390167278
+IL,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",199.2974544014758
+IL,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1288.8267604916173
+IL,loss_to,`0020 Forest (presnfcd is null),622085.5504410231
+IL,loss_to,`0020 Forest (presnfcd is null),45341.58671434999
+IL,loss_to,`0020 Forest (presnfcd is null),246.39477174491077
+IL,loss_to,`0022 Noncensus water (presnfcd is null),629.4949836118262
+IL,loss_to,`0023 Census water (presnfcd is null),64.5815269981857
+IL,gain_from,`0001 Agricultural land,75.17243414231021
+IL,gain_from,`0002 Cropland,9339.050947384343
+IL,gain_from,`0002 Cropland,121.58524
+IL,gain_from,`0002 Cropland,25.41811400000328
+IL,gain_from,`0003  Pasture (improved through cultural practices),13097.635447082386
+IL,gain_from,`0003  Pasture (improved through cultural practices),1525.9134880372067
+IL,gain_from,`0004 Idle farmland,2651.3790305384896
+IL,gain_from,`0004 Idle farmland,1565.5999483176984
+IL,gain_from,`0008 Windbreak/Shelterbelt,49.226857810813314
+IL,gain_from,`0010 Developed,706.0382697574983
+IL,gain_from,"`0011 Cultural (business, residential, other intense human activity)",2290.5655872391867
+IL,gain_from,"`0011 Cultural (business, residential, other intense human activity)",98.42075221394717
+IL,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",1485.6801255657906
+IL,gain_from,`0017 Wetland,928.6139648528667
+IL,gain_from,`0017 Wetland,380.13535362766015
+IL,gain_from,`0020 Forest (presnfcd is null),622085.5504410231
+IL,gain_from,`0020 Forest (presnfcd is null),45341.58671434999
+IL,gain_from,`0020 Forest (presnfcd is null),246.39477174491077
+IL,gain_from,`0022 Noncensus water (presnfcd is null),848.6691472429811
+IN,loss_to,`0001 Agricultural land,1761.3158309003659
+IN,loss_to,`0002 Cropland,3276.3356117143685
+IN,loss_to,`0003  Pasture (improved through cultural practices),6697.096578471928
+IN,loss_to,`0004 Idle farmland,668.2943523885726
+IN,loss_to,`0010 Developed,1352.377170650228
+IN,loss_to,`0010 Developed,184.23074074074074
+IN,loss_to,"`0011 Cultural (business, residential, other intense human activity)",3475.367200842443
+IN,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",458.9548088029004
+IN,loss_to,`0020 Forest (presnfcd is null),646044.3703232574
+IN,loss_to,`0020 Forest (presnfcd is null),23432.76105272708
+IN,loss_to,`0022 Noncensus water (presnfcd is null),482.89894421516664
+IN,loss_to,`0023 Census water (presnfcd is null),17.47643352112676
+IN,gain_from,`0001 Agricultural land,105.67573213599545
+IN,gain_from,`0002 Cropland,2154.214264114278
+IN,gain_from,`0002 Cropland,375.99672131147537
+IN,gain_from,`0003  Pasture (improved through cultural practices),3483.263870321584
+IN,gain_from,`0004 Idle farmland,2817.002974826591
+IN,gain_from,`0007 Maintained wildlife opening,134.97641807875905
+IN,gain_from,`0010 Developed,2354.6687912710227
+IN,gain_from,"`0011 Cultural (business, residential, other intense human activity)",4138.12626775672
+IN,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",1230.6080386583662
+IN,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",4.229207162944764
+IN,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",2189.885432100037
+IN,gain_from,`0017 Wetland,26.676759266200445
+IN,gain_from,`0020 Forest (presnfcd is null),646044.3703232574
+IN,gain_from,`0020 Forest (presnfcd is null),23432.76105272708
+IN,gain_from,`0022 Noncensus water (presnfcd is null),430.59749820006425
+IN,gain_from,`0023 Census water (presnfcd is null),30.215162165894856
+KS,loss_to,`0001 Agricultural land,842.8724797002517
+KS,loss_to,`0002 Cropland,4746.84222265082
+KS,loss_to,`0002 Cropland,840.8145149530943
+KS,loss_to,`0003  Pasture (improved through cultural practices),12901.737106896007
+KS,loss_to,`0003  Pasture (improved through cultural practices),2259.645169915586
+KS,loss_to,`0004 Idle farmland,1372.9156321539988
+KS,loss_to,`0004 Idle farmland,947.5846120899952
+KS,loss_to,`0009 Rangeland,3998.0168593241838
+KS,loss_to,"`0011 Cultural (business, residential, other intense human activity)",441.3453379900065
+KS,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",1026.5803532638386
+KS,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",206.83592781529464
+KS,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",26.039341880341876
+KS,loss_to,`0017 Wetland,203.13707747286716
+KS,loss_to,`0020 Forest (presnfcd is null),321419.817738817
+KS,loss_to,`0020 Forest (presnfcd is null),1943.3544409410736
+KS,loss_to,`0020 Forest (presnfcd is null),15770.312773426773
+KS,loss_to,`0022 Noncensus water (presnfcd is null),1085.9659860367412
+KS,loss_to,`0022 Noncensus water (presnfcd is null),71.0617477008379
+KS,gain_from,`0002 Cropland,3984.167408455486
+KS,gain_from,`0003  Pasture (improved through cultural practices),11844.886023599167
+KS,gain_from,`0003  Pasture (improved through cultural practices),672.5963973956825
+KS,gain_from,`0004 Idle farmland,1934.516711368241
+KS,gain_from,`0007 Maintained wildlife opening,122.23960000000001
+KS,gain_from,`0009 Rangeland,1738.9532423526791
+KS,gain_from,`0009 Rangeland,29.27870043992074
+KS,gain_from,"`0011 Cultural (business, residential, other intense human activity)",868.0756677736327
+KS,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",634.444623337335
+KS,gain_from,`0020 Forest (presnfcd is null),320938.04959427164
+KS,gain_from,`0020 Forest (presnfcd is null),1943.3544409410736
+KS,gain_from,`0020 Forest (presnfcd is null),16252.080917972124
+KS,gain_from,`0022 Noncensus water (presnfcd is null),649.6631991663726
+KS,gain_from,`0023 Census water (presnfcd is null),521.1464660120716
+KY,loss_to,`0001 Agricultural land,1911.0364278486804
+KY,loss_to,`0002 Cropland,9638.024817496327
+KY,loss_to,`0002 Cropland,2.3039944012472526
+KY,loss_to,`0003  Pasture (improved through cultural practices),11944.92819151481
+KY,loss_to,`0004 Idle farmland,2088.9402882922636
+KY,loss_to,`0010 Developed,4870.862078913202
+KY,loss_to,"`0011 Cultural (business, residential, other intense human activity)",8276.10100451219
+KY,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",10640.73401112081
+KY,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",213.8595847494114
+KY,loss_to,`0017 Wetland,51.35529346811789
+KY,loss_to,`0020 Forest (presnfcd is null),1496618.3634985962
+KY,loss_to,`0020 Forest (presnfcd is null),24805.12575648522
+KY,loss_to,`0022 Noncensus water (presnfcd is null),1057.6303521937903
+KY,loss_to,`0023 Census water (presnfcd is null),328.248863135633
+KY,gain_from,`0001 Agricultural land,1.4680225900737955
+KY,gain_from,`0002 Cropland,9518.840655307427
+KY,gain_from,`0002 Cropland,7.771682607192225
+KY,gain_from,`0003  Pasture (improved through cultural practices),12038.149801584968
+KY,gain_from,`0004 Idle farmland,5596.728322856289
+KY,gain_from,`0007 Maintained wildlife opening,2597.4226145271323
+KY,gain_from,`0010 Developed,8368.605728609564
+KY,gain_from,`0010 Developed,248.96226565916248
+KY,gain_from,"`0011 Cultural (business, residential, other intense human activity)",4885.490127266268
+KY,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",4397.9532165025885
+KY,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",13.017047023612854
+KY,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",71.33919212800825
+KY,gain_from,`0020 Forest (presnfcd is null),1496118.7359253946
+KY,gain_from,`0020 Forest (presnfcd is null),24805.12575648522
+KY,gain_from,`0020 Forest (presnfcd is null),499.62757320173347
+KY,gain_from,`0022 Noncensus water (presnfcd is null),524.8062310111789
+KY,gain_from,`0023 Census water (presnfcd is null),6.241990183692721
+LA,loss_to,`0001 Agricultural land,5269.467425187654
+LA,loss_to,`0002 Cropland,2049.880213001303
+LA,loss_to,`0003  Pasture (improved through cultural practices),6760.974855451113
+LA,loss_to,`0004 Idle farmland,2609.351358602969
+LA,loss_to,`0010 Developed,543.4157992846959
+LA,loss_to,"`0011 Cultural (business, residential, other intense human activity)",7402.154308838376
+LA,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",6803.38217975449
+LA,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",896.6852128340821
+LA,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1525.6315518230517
+LA,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",320.7686474782568
+LA,loss_to,`0020 Forest (presnfcd is null),2365181.740716337
+LA,loss_to,`0020 Forest (presnfcd is null),44533.60599620828
+LA,loss_to,`0020 Forest (presnfcd is null),3634.5219159126964
+LA,loss_to,`0022 Noncensus water (presnfcd is null),2172.383176132782
+LA,loss_to,`0023 Census water (presnfcd is null),108.32308091296086
+LA,gain_from,`0001 Agricultural land,1035.6836431132883
+LA,gain_from,`0002 Cropland,3006.042074445606
+LA,gain_from,`0002 Cropland,232.92330108147164
+LA,gain_from,`0003  Pasture (improved through cultural practices),10192.408175647397
+LA,gain_from,`0004 Idle farmland,6152.489111491282
+LA,gain_from,`0007 Maintained wildlife opening,2301.270761777291
+LA,gain_from,`0010 Developed,972.1237360449909
+LA,gain_from,"`0011 Cultural (business, residential, other intense human activity)",3792.4129637447086
+LA,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",5889.926016910619
+LA,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",10.491328394637279
+LA,gain_from,`0017 Wetland,1652.5679826090309
+LA,gain_from,`0020 Forest (presnfcd is null),2357573.7376439893
+LA,gain_from,`0020 Forest (presnfcd is null),47513.901043569604
+LA,gain_from,`0020 Forest (presnfcd is null),8262.22994089952
+LA,gain_from,`0022 Noncensus water (presnfcd is null),1255.1456002766558
+LA,gain_from,`0023 Census water (presnfcd is null),628.8566742701074
+MA,loss_to,`0001 Agricultural land,647.5946632101467
+MA,loss_to,`0002 Cropland,415.0800871261073
+MA,loss_to,`0004 Idle farmland,92.27559723053626
+MA,loss_to,`0010 Developed,25.006054223525954
+MA,loss_to,"`0011 Cultural (business, residential, other intense human activity)",4426.0922195156045
+MA,loss_to,"`0011 Cultural (business, residential, other intense human activity)",24.456107399945402
+MA,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",523.1276828903431
+MA,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",45.82275553402235
+MA,loss_to,`0017 Wetland,1167.3193324651838
+MA,loss_to,`0020 Forest (presnfcd is null),408602.9878274575
+MA,loss_to,`0020 Forest (presnfcd is null),18133.243694317018
+MA,loss_to,`0020 Forest (presnfcd is null),1504.3503778856311
+MA,loss_to,`0022 Noncensus water (presnfcd is null),338.09324160759724
+MA,loss_to,`0023 Census water (presnfcd is null),158.16063781812966
+MA,gain_from,`0001 Agricultural land,3.0560459417186716
+MA,gain_from,`0002 Cropland,370.39824789629586
+MA,gain_from,`0003  Pasture (improved through cultural practices),270.86794839415506
+MA,gain_from,`0004 Idle farmland,47.95467283976046
+MA,gain_from,`0010 Developed,874.2864539011367
+MA,gain_from,"`0011 Cultural (business, residential, other intense human activity)",1332.8785047534402
+MA,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",528.3625656475327
+MA,gain_from,`0017 Wetland,92.27059208110025
+MA,gain_from,`0020 Forest (presnfcd is null),408897.13466488296
+MA,gain_from,`0020 Forest (presnfcd is null),18414.88128951686
+MA,gain_from,`0020 Forest (presnfcd is null),928.5659452603023
+MD,loss_to,`0001 Agricultural land,107.48851001172848
+MD,loss_to,`0002 Cropland,314.71415791155925
+MD,loss_to,`0003  Pasture (improved through cultural practices),225.81452134597288
+MD,loss_to,`0010 Developed,161.2436722273481
+MD,loss_to,"`0011 Cultural (business, residential, other intense human activity)",1267.4166921956944
+MD,loss_to,"`0011 Cultural (business, residential, other intense human activity)",82.88353047821272
+MD,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",852.8678298223401
+MD,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",28.013750917286885
+MD,loss_to,`0017 Wetland,234.76614728842424
+MD,loss_to,`0020 Forest (presnfcd is null),288020.5738774675
+MD,loss_to,`0020 Forest (presnfcd is null),41645.38186167996
+MD,loss_to,`0022 Noncensus water (presnfcd is null),64.81601114682071
+MD,gain_from,`0002 Cropland,1028.996410069324
+MD,gain_from,`0003  Pasture (improved through cultural practices),133.93317519892437
+MD,gain_from,`0004 Idle farmland,34.832275784861864
+MD,gain_from,`0010 Developed,231.71429503403846
+MD,gain_from,"`0011 Cultural (business, residential, other intense human activity)",1166.8472355066501
+MD,gain_from,"`0011 Cultural (business, residential, other intense human activity)",10.287205059036644
+MD,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",1047.5018064075264
+MD,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",759.1627262818487
+MD,gain_from,`0017 Wetland,18.924595535283345
+MD,gain_from,`0020 Forest (presnfcd is null),285940.4684370531
+MD,gain_from,`0020 Forest (presnfcd is null),43725.48730209431
+MD,gain_from,`0022 Noncensus water (presnfcd is null),17.29703727765142
+MD,gain_from,`0023 Census water (presnfcd is null),2.668326163562871
+ME,loss_to,`0001 Agricultural land,414.546234567817
+ME,loss_to,`0001 Agricultural land,664.6150326797386
+ME,loss_to,`0002 Cropland,260.08175758698843
+ME,loss_to,`0003  Pasture (improved through cultural practices),128.55906552081163
+ME,loss_to,`0009 Rangeland,568.8974206869034
+ME,loss_to,`0010 Developed,1507.059400439808
+ME,loss_to,"`0011 Cultural (business, residential, other intense human activity)",8662.207409547475
+ME,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",7483.230342706373
+ME,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",344.1794450054354
+ME,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",2735.698006825171
+ME,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",34.59166253622396
+ME,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1567.4437576205119
+ME,loss_to,`0020 Forest (presnfcd is null),3344267.5023775976
+ME,loss_to,`0020 Forest (presnfcd is null),104720.85505005081
+ME,loss_to,`0020 Forest (presnfcd is null),28196.154903658156
+ME,loss_to,`0022 Noncensus water (presnfcd is null),973.8486307626634
+ME,loss_to,`0023 Census water (presnfcd is null),386.65973792945823
+ME,gain_from,`0002 Cropland,920.6001542345261
+ME,gain_from,`0004 Idle farmland,519.6676446615643
+ME,gain_from,`0010 Developed,168.48675972226914
+ME,gain_from,"`0011 Cultural (business, residential, other intense human activity)",1238.7241347351178
+ME,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",2594.8161037011314
+ME,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",180.1110335601393
+ME,gain_from,`0017 Wetland,288.5580711539609
+ME,gain_from,`0020 Forest (presnfcd is null),3346625.78402266
+ME,gain_from,`0020 Forest (presnfcd is null),105886.37917048785
+ME,gain_from,`0020 Forest (presnfcd is null),24672.349138158836
+ME,gain_from,`0022 Noncensus water (presnfcd is null),301.6706834218246
+MI,loss_to,`0001 Agricultural land,320.19197625052794
+MI,loss_to,`0002 Cropland,5819.786177014907
+MI,loss_to,`0003  Pasture (improved through cultural practices),221.01596631070035
+MI,loss_to,`0004 Idle farmland,1715.9127969247709
+MI,loss_to,`0007 Maintained wildlife opening,571.0483317000758
+MI,loss_to,`0008 Windbreak/Shelterbelt,164.33671029582146
+MI,loss_to,`0009 Rangeland,1026.5296896528546
+MI,loss_to,`0010 Developed,1173.652231568598
+MI,loss_to,`0010 Developed,920.2437788742169
+MI,loss_to,"`0011 Cultural (business, residential, other intense human activity)",7825.439184934516
+MI,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",2695.5882519227775
+MI,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",77.14822519142665
+MI,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",2422.4308856023595
+MI,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",26.165399001915333
+MI,loss_to,`0017 Wetland,1810.989519504655
+MI,loss_to,`0020 Forest (presnfcd is null),2673471.847844005
+MI,loss_to,`0020 Forest (presnfcd is null),109817.7727273111
+MI,loss_to,`0020 Forest (presnfcd is null),35438.97000993123
+MI,loss_to,`0022 Noncensus water (presnfcd is null),523.0420193541214
+MI,loss_to,`0023 Census water (presnfcd is null),1139.0875936396078
+MI,gain_from,`0001 Agricultural land,314.77368916146355
+MI,gain_from,`0002 Cropland,1135.829544141793
+MI,gain_from,`0003  Pasture (improved through cultural practices),965.4873146751148
+MI,gain_from,`0003  Pasture (improved through cultural practices),743.0788229694386
+MI,gain_from,`0004 Idle farmland,6061.777848919465
+MI,gain_from,`0007 Maintained wildlife opening,783.0211237029029
+MI,gain_from,`0007 Maintained wildlife opening,185.20078256527248
+MI,gain_from,`0010 Developed,782.4614645385461
+MI,gain_from,`0010 Developed,45.21752293107959
+MI,gain_from,"`0011 Cultural (business, residential, other intense human activity)",2704.5257549345424
+MI,gain_from,"`0011 Cultural (business, residential, other intense human activity)",14.091905160121135
+MI,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",2680.47080492931
+MI,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",137.1352213322093
+MI,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",4.631389214751544
+MI,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",233.96285957952279
+MI,gain_from,`0017 Wetland,2657.604823403924
+MI,gain_from,`0017 Wetland,9.521056569564198
+MI,gain_from,`0017 Wetland,335.8204815904014
+MI,gain_from,`0020 Forest (presnfcd is null),2670323.493599508
+MI,gain_from,`0020 Forest (presnfcd is null),112203.50213982284
+MI,gain_from,`0020 Forest (presnfcd is null),36201.59484191671
+MI,gain_from,`0022 Noncensus water (presnfcd is null),68.93372041637045
+MI,gain_from,`0023 Census water (presnfcd is null),167.0923116192439
+MN,loss_to,`0001 Agricultural land,70.44017735522634
+MN,loss_to,`0002 Cropland,5291.482305897572
+MN,loss_to,`0002 Cropland,5.298034379022463
+MN,loss_to,`0002 Cropland,46.16089024338091
+MN,loss_to,`0003  Pasture (improved through cultural practices),2198.8800826538413
+MN,loss_to,`0003  Pasture (improved through cultural practices),36.067203665507314
+MN,loss_to,`0004 Idle farmland,773.578654906775
+MN,loss_to,`0010 Developed,958.0759179624393
+MN,loss_to,`0010 Developed,5.050308949112807
+MN,loss_to,"`0011 Cultural (business, residential, other intense human activity)",4972.3076697856195
+MN,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",3476.773063711555
+MN,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",56.43555064379228
+MN,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",57.36230434423282
+MN,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",7587.895439261753
+MN,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1182.2547944469072
+MN,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",329.73351252645796
+MN,loss_to,`0016 Nonvegetated,53.9352898132808
+MN,loss_to,`0020 Forest (presnfcd is null),3037670.221906234
+MN,loss_to,`0020 Forest (presnfcd is null),287045.0863064913
+MN,loss_to,`0020 Forest (presnfcd is null),81672.33241594215
+MN,loss_to,`0022 Noncensus water (presnfcd is null),408.7763296628154
+MN,loss_to,`0022 Noncensus water (presnfcd is null),301.3525026237122
+MN,loss_to,`0023 Census water (presnfcd is null),160.05235380457765
+MN,loss_to,`0023 Census water (presnfcd is null),39.26654838112398
+MN,gain_from,`0001 Agricultural land,1939.3994893690133
+MN,gain_from,`0001 Agricultural land,455.0762129586045
+MN,gain_from,`0002 Cropland,4800.534354947297
+MN,gain_from,`0002 Cropland,64.8734417115987
+MN,gain_from,`0002 Cropland,15.162100783955568
+MN,gain_from,`0003  Pasture (improved through cultural practices),2352.0666967618067
+MN,gain_from,`0003  Pasture (improved through cultural practices),7.669850873084296
+MN,gain_from,`0004 Idle farmland,3203.9897717095746
+MN,gain_from,`0007 Maintained wildlife opening,1918.8539713793182
+MN,gain_from,`0009 Rangeland,1337.792775398186
+MN,gain_from,`0009 Rangeland,126.74785692497134
+MN,gain_from,`0010 Developed,1769.6163265709015
+MN,gain_from,`0010 Developed,442.1423862209527
+MN,gain_from,`0010 Developed,253.7951439415804
+MN,gain_from,"`0011 Cultural (business, residential, other intense human activity)",1970.238078148823
+MN,gain_from,"`0011 Cultural (business, residential, other intense human activity)",14.196653354046758
+MN,gain_from,"`0011 Cultural (business, residential, other intense human activity)",469.4222254711732
+MN,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",2103.271940345984
+MN,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",58.10292934813434
+MN,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",6.84246632256937
+MN,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",8736.727201555099
+MN,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",306.87169450105756
+MN,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",293.8542922024598
+MN,gain_from,`0017 Wetland,29874.122280464086
+MN,gain_from,`0017 Wetland,243.28358937465734
+MN,gain_from,`0017 Wetland,4590.373839827586
+MN,gain_from,`0020 Forest (presnfcd is null),3035327.431275076
+MN,gain_from,`0020 Forest (presnfcd is null),286973.8476332093
+MN,gain_from,`0020 Forest (presnfcd is null),84086.36172038256
+MN,gain_from,`0022 Noncensus water (presnfcd is null),903.7896236715794
+MN,gain_from,`0022 Noncensus water (presnfcd is null),227.62261532362294
+MN,gain_from,`0023 Census water (presnfcd is null),387.11880980489207
+MN,gain_from,`0023 Census water (presnfcd is null),246.31966677743782
+MO,loss_to,`0001 Agricultural land,1810.349274295017
+MO,loss_to,`0001 Agricultural land,5.932393726130274
+MO,loss_to,`0001 Agricultural land,67.70668653137898
+MO,loss_to,`0002 Cropland,8971.956640383274
+MO,loss_to,`0003  Pasture (improved through cultural practices),14488.238778091752
+MO,loss_to,`0003  Pasture (improved through cultural practices),875.3290698679742
+MO,loss_to,`0004 Idle farmland,1858.9958790217745
+MO,loss_to,`0007 Maintained wildlife opening,201.71352419824876
+MO,loss_to,`0010 Developed,9.61795999638913
+MO,loss_to,`0010 Developed,7.099853722656423
+MO,loss_to,"`0011 Cultural (business, residential, other intense human activity)",6393.935983259956
+MO,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",3425.0102661513315
+MO,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",40.63292579215221
+MO,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",146.7171121112077
+MO,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",774.8252252249363
+MO,loss_to,`0020 Forest (presnfcd is null),2070555.3021997097
+MO,loss_to,`0020 Forest (presnfcd is null),47065.48721336101
+MO,loss_to,`0020 Forest (presnfcd is null),27154.430902693788
+MO,loss_to,`0022 Noncensus water (presnfcd is null),2717.5555520372586
+MO,loss_to,`0023 Census water (presnfcd is null),368.2590374434309
+MO,gain_from,`0001 Agricultural land,507.83770877890595
+MO,gain_from,`0002 Cropland,12206.547650958002
+MO,gain_from,`0002 Cropland,1047.6089064354433
+MO,gain_from,`0002 Cropland,22.799913057288514
+MO,gain_from,`0003  Pasture (improved through cultural practices),39025.66000326253
+MO,gain_from,`0003  Pasture (improved through cultural practices),1722.6063632018424
+MO,gain_from,`0004 Idle farmland,3209.879211613142
+MO,gain_from,`0007 Maintained wildlife opening,479.18722735200333
+MO,gain_from,`0010 Developed,832.4466413277805
+MO,gain_from,`0010 Developed,58.03832713266354
+MO,gain_from,"`0011 Cultural (business, residential, other intense human activity)",5633.627035177395
+MO,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",2539.8731046949456
+MO,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",839.5537316574809
+MO,gain_from,`0017 Wetland,2391.309204198361
+MO,gain_from,`0020 Forest (presnfcd is null),2069706.9401289409
+MO,gain_from,`0020 Forest (presnfcd is null),46769.02537249441
+MO,gain_from,`0020 Forest (presnfcd is null),28299.254814329404
+MO,gain_from,`0022 Noncensus water (presnfcd is null),2486.500803690664
+MO,gain_from,`0023 Census water (presnfcd is null),674.2646308659132
+MS,loss_to,`0001 Agricultural land,6007.546863574906
+MS,loss_to,`0002 Cropland,7844.068121137946
+MS,loss_to,`0003  Pasture (improved through cultural practices),25501.987090153027
+MS,loss_to,`0004 Idle farmland,8211.189219014708
+MS,loss_to,`0010 Developed,4211.810829422855
+MS,loss_to,"`0011 Cultural (business, residential, other intense human activity)",17664.515534609905
+MS,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",10947.73998480183
+MS,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",38.09315899118666
+MS,loss_to,`0020 Forest (presnfcd is null),3617130.080466369
+MS,loss_to,`0020 Forest (presnfcd is null),38293.89184686236
+MS,loss_to,`0020 Forest (presnfcd is null),897.3210347298275
+MS,loss_to,`0022 Noncensus water (presnfcd is null),2836.903390565248
+MS,loss_to,`0023 Census water (presnfcd is null),3017.5775703704803
+MS,gain_from,`0001 Agricultural land,848.0881817849317
+MS,gain_from,`0002 Cropland,3563.9061300032404
+MS,gain_from,`0002 Cropland,53.09419861819767
+MS,gain_from,`0003  Pasture (improved through cultural practices),10206.079999431637
+MS,gain_from,`0004 Idle farmland,20493.816672126246
+MS,gain_from,`0007 Maintained wildlife opening,7949.813565089088
+MS,gain_from,`0010 Developed,507.2951572083923
+MS,gain_from,"`0011 Cultural (business, residential, other intense human activity)",8656.261101421573
+MS,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",11578.244677651433
+MS,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",123.98828846105792
+MS,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",16.32366218665119
+MS,gain_from,`0020 Forest (presnfcd is null),3617106.044575463
+MS,gain_from,`0020 Forest (presnfcd is null),37620.21216624971
+MS,gain_from,`0020 Forest (presnfcd is null),1595.036606248921
+MS,gain_from,`0022 Noncensus water (presnfcd is null),1513.3636735846496
+MS,gain_from,`0023 Census water (presnfcd is null),150.861020712702
+MT,loss_to,`0002 Cropland,217.56502018144008
+MT,loss_to,`0002 Cropland,193.86122621373875
+MT,loss_to,`0009 Rangeland,14387.449951669314
+MT,loss_to,`0009 Rangeland,2173.688897496174
+MT,loss_to,`0009 Rangeland,3303.398659469804
+MT,loss_to,`0010 Developed,152.27007475884452
+MT,loss_to,`0010 Developed,120.91574416472545
+MT,loss_to,"`0011 Cultural (business, residential, other intense human activity)",411.36281501039974
+MT,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",3688.779765917916
+MT,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",238.36920547950064
+MT,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",56.62764056109444
+MT,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1050.0420352414778
+MT,loss_to,`0016 Nonvegetated,169.85538475800254
+MT,loss_to,`0016 Nonvegetated,662.870635699823
+MT,loss_to,`0017 Wetland,439.9527478060062
+MT,loss_to,`0020 Forest (presnfcd is null),1943398.3806744767
+MT,loss_to,`0020 Forest (presnfcd is null),365994.5395818704
+MT,loss_to,`0020 Forest (presnfcd is null),216455.40521157306
+MT,loss_to,`0022 Noncensus water (presnfcd is null),788.2321624472137
+MT,loss_to,`0022 Noncensus water (presnfcd is null),48.77612393612776
+MT,loss_to,`0023 Census water (presnfcd is null),518.351077367454
+MT,gain_from,`0001 Agricultural land,636.6266506602641
+MT,gain_from,`0002 Cropland,238.0542182815574
+MT,gain_from,`0003  Pasture (improved through cultural practices),218.94408162808472
+MT,gain_from,`0004 Idle farmland,195.76182647073617
+MT,gain_from,`0009 Rangeland,16014.108268392216
+MT,gain_from,`0009 Rangeland,4803.27599684996
+MT,gain_from,`0009 Rangeland,9581.908619685606
+MT,gain_from,"`0011 Cultural (business, residential, other intense human activity)",201.3292919736266
+MT,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",855.8451855041992
+MT,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",540.7476409075814
+MT,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",449.1608266925502
+MT,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",182.10946969696968
+MT,gain_from,`0020 Forest (presnfcd is null),1923717.6768971598
+MT,gain_from,`0020 Forest (presnfcd is null),368774.6687057491
+MT,gain_from,`0020 Forest (presnfcd is null),233355.97986501147
+MT,gain_from,`0021 Nonforest (presnfcd is null),7218.59355557914
+MT,gain_from,`0021 Nonforest (presnfcd is null),674.9717656316017
+MT,gain_from,`0021 Nonforest (presnfcd is null),2386.6668410216494
+MT,gain_from,`0022 Noncensus water (presnfcd is null),316.00546847713633
+MT,gain_from,`0022 Noncensus water (presnfcd is null),51.24472798570189
+MT,gain_from,`0023 Census water (presnfcd is null),13.324277647058823
+NC,loss_to,`0001 Agricultural land,5874.436551841365
+NC,loss_to,`0002 Cropland,8952.660803637868
+NC,loss_to,`0003  Pasture (improved through cultural practices),6522.057988786533
+NC,loss_to,`0004 Idle farmland,2312.4243716036804
+NC,loss_to,`0010 Developed,3948.571984992913
+NC,loss_to,"`0011 Cultural (business, residential, other intense human activity)",40622.74957248294
+NC,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",13377.590140832883
+NC,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",30.457502799653906
+NC,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",2397.2948540700204
+NC,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",767.5916149935155
+NC,loss_to,`0020 Forest (presnfcd is null),3025098.0132109695
+NC,loss_to,`0020 Forest (presnfcd is null),111077.0575884943
+NC,loss_to,`0020 Forest (presnfcd is null),4475.344505733303
+NC,loss_to,`0022 Noncensus water (presnfcd is null),2017.6629006727105
+NC,loss_to,`0023 Census water (presnfcd is null),1428.7406098883573
+NC,gain_from,`0001 Agricultural land,336.8548038372014
+NC,gain_from,`0002 Cropland,8105.160537013231
+NC,gain_from,`0003  Pasture (improved through cultural practices),6861.885614185344
+NC,gain_from,`0004 Idle farmland,6209.090077858551
+NC,gain_from,`0007 Maintained wildlife opening,1826.1672368534814
+NC,gain_from,`0010 Developed,2188.602065615709
+NC,gain_from,"`0011 Cultural (business, residential, other intense human activity)",15709.718915015717
+NC,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",7328.439187119149
+NC,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",4.830783809616286
+NC,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",226.01587909259612
+NC,gain_from,`0017 Wetland,365.527577139955
+NC,gain_from,`0020 Forest (presnfcd is null),3009902.7014083825
+NC,gain_from,`0020 Forest (presnfcd is null),113685.82365166447
+NC,gain_from,`0020 Forest (presnfcd is null),17061.890245150567
+NC,gain_from,`0022 Noncensus water (presnfcd is null),603.2301303528405
+NC,gain_from,`0023 Census water (presnfcd is null),20.861394004364715
+ND,loss_to,`0002 Cropland,138.8146499435982
+ND,loss_to,`0003  Pasture (improved through cultural practices),106.23024881484397
+ND,loss_to,`0009 Rangeland,200.76423827592782
+ND,loss_to,`0009 Rangeland,10.790137059818882
+ND,loss_to,`0009 Rangeland,194.59446187789104
+ND,loss_to,"`0011 Cultural (business, residential, other intense human activity)",321.44070566426836
+ND,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",131.26591301312402
+ND,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",115.69076247768889
+ND,loss_to,`0020 Forest (presnfcd is null),73986.97852876253
+ND,loss_to,`0020 Forest (presnfcd is null),7903.837903103184
+ND,loss_to,`0020 Forest (presnfcd is null),40001.60604277434
+ND,loss_to,`0022 Noncensus water (presnfcd is null),35.007915600826564
+ND,loss_to,`0023 Census water (presnfcd is null),16.577122332687726
+ND,loss_to,`0023 Census water (presnfcd is null),92.63563843461792
+ND,loss_to,`0023 Census water (presnfcd is null),21.398762113450076
+ND,gain_from,`0001 Agricultural land,1313.4303426874817
+ND,gain_from,`0002 Cropland,51.162902647067476
+ND,gain_from,`0003  Pasture (improved through cultural practices),11.351714990318808
+ND,gain_from,`0004 Idle farmland,833.9582299936931
+ND,gain_from,`0008 Windbreak/Shelterbelt,838.285905189166
+ND,gain_from,`0009 Rangeland,1170.062724886544
+ND,gain_from,`0009 Rangeland,585.7248016040166
+ND,gain_from,`0009 Rangeland,1536.4702157990405
+ND,gain_from,"`0011 Cultural (business, residential, other intense human activity)",46.87091539858826
+ND,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",9.766706834637791
+ND,gain_from,`0020 Forest (presnfcd is null),74401.11508841786
+ND,gain_from,`0020 Forest (presnfcd is null),7903.837903103184
+ND,gain_from,`0020 Forest (presnfcd is null),39587.469483119
+ND,gain_from,`0022 Noncensus water (presnfcd is null),385.4277233262905
+ND,gain_from,`0023 Census water (presnfcd is null),22.3153569863104
+NE,loss_to,`0001 Agricultural land,16.559252716950255
+NE,loss_to,`0002 Cropland,1057.1894460035792
+NE,loss_to,`0003  Pasture (improved through cultural practices),2993.1815535649744
+NE,loss_to,`0003  Pasture (improved through cultural practices),35.36541333599494
+NE,loss_to,`0004 Idle farmland,5.346794896235659
+NE,loss_to,`0009 Rangeland,3455.791173143532
+NE,loss_to,`0010 Developed,56.91266670316175
+NE,loss_to,`0010 Developed,577.6019986175115
+NE,loss_to,"`0011 Cultural (business, residential, other intense human activity)",373.9114228900795
+NE,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",34.98430687084949
+NE,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",55.88706550556292
+NE,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",224.63713816586
+NE,loss_to,`0020 Forest (presnfcd is null),185439.22473207625
+NE,loss_to,`0020 Forest (presnfcd is null),3172.4487257255246
+NE,loss_to,`0020 Forest (presnfcd is null),14070.75240355599
+NE,loss_to,`0022 Noncensus water (presnfcd is null),366.57007375639
+NE,loss_to,`0023 Census water (presnfcd is null),9.133985823009862
+NE,gain_from,`0001 Agricultural land,547.2980716701353
+NE,gain_from,`0002 Cropland,1560.9346151527423
+NE,gain_from,`0003  Pasture (improved through cultural practices),4588.902888637009
+NE,gain_from,`0003  Pasture (improved through cultural practices),3224.3769847281133
+NE,gain_from,`0004 Idle farmland,71.29583378516031
+NE,gain_from,`0008 Windbreak/Shelterbelt,875.7631777524734
+NE,gain_from,`0009 Rangeland,1714.403228769928
+NE,gain_from,`0010 Developed,267.9559469225369
+NE,gain_from,"`0011 Cultural (business, residential, other intense human activity)",138.32387916521617
+NE,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",491.9614603476499
+NE,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",169.2688701923077
+NE,gain_from,`0020 Forest (presnfcd is null),185001.46268576206
+NE,gain_from,`0020 Forest (presnfcd is null),3513.986326297138
+NE,gain_from,`0020 Forest (presnfcd is null),14166.976849298593
+NE,gain_from,`0022 Noncensus water (presnfcd is null),258.5571511869905
+NH,loss_to,`0001 Agricultural land,34.3453037181702
+NH,loss_to,`0003  Pasture (improved through cultural practices),35.55010733596708
+NH,loss_to,`0004 Idle farmland,8.087463357658946
+NH,loss_to,`0010 Developed,33.853127703181144
+NH,loss_to,"`0011 Cultural (business, residential, other intense human activity)",3203.4432152631734
+NH,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",1003.0731582916369
+NH,loss_to,`0020 Forest (presnfcd is null),643400.5912200015
+NH,loss_to,`0020 Forest (presnfcd is null),42992.262325968666
+NH,loss_to,`0020 Forest (presnfcd is null),968.0805215839218
+NH,loss_to,`0022 Noncensus water (presnfcd is null),0.782603353181371
+NH,gain_from,`0003  Pasture (improved through cultural practices),402.1023828015277
+NH,gain_from,`0004 Idle farmland,455.44932982230796
+NH,gain_from,`0007 Maintained wildlife opening,13.358640208218052
+NH,gain_from,`0010 Developed,1362.7787543598472
+NH,gain_from,"`0011 Cultural (business, residential, other intense human activity)",2085.8877039244935
+NH,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",538.7307898482761
+NH,gain_from,`0017 Wetland,15.093850928285928
+NH,gain_from,`0020 Forest (presnfcd is null),643616.8781280236
+NH,gain_from,`0020 Forest (presnfcd is null),42992.262325968666
+NH,gain_from,`0020 Forest (presnfcd is null),751.793613561834
+NJ,loss_to,`0001 Agricultural land,24.946828247753132
+NJ,loss_to,`0002 Cropland,738.2732588010763
+NJ,loss_to,`0004 Idle farmland,9.9671621144687
+NJ,loss_to,`0010 Developed,431.8645375345718
+NJ,loss_to,`0010 Developed,504.30381746609606
+NJ,loss_to,"`0011 Cultural (business, residential, other intense human activity)",650.7370391601659
+NJ,loss_to,"`0011 Cultural (business, residential, other intense human activity)",135.24514005474444
+NJ,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",648.615718712322
+NJ,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",35.78899278079796
+NJ,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",286.8308370459022
+NJ,loss_to,`0020 Forest (presnfcd is null),327368.47359379655
+NJ,loss_to,`0020 Forest (presnfcd is null),56650.429267163454
+NJ,loss_to,`0020 Forest (presnfcd is null),931.3887941069727
+NJ,loss_to,`0022 Noncensus water (presnfcd is null),24.3585322343216
+NJ,loss_to,`0022 Noncensus water (presnfcd is null),46.40642465750814
+NJ,loss_to,`0023 Census water (presnfcd is null),2.06708750793133
+NJ,gain_from,`0001 Agricultural land,43.146441793522385
+NJ,gain_from,`0002 Cropland,31.595561403291953
+NJ,gain_from,`0003  Pasture (improved through cultural practices),4.968652609795833
+NJ,gain_from,`0004 Idle farmland,22.743981799262702
+NJ,gain_from,`0004 Idle farmland,442.833139800337
+NJ,gain_from,`0007 Maintained wildlife opening,84.65898522181864
+NJ,gain_from,`0010 Developed,21.44893696620972
+NJ,gain_from,"`0011 Cultural (business, residential, other intense human activity)",891.7492465321675
+NJ,gain_from,"`0011 Cultural (business, residential, other intense human activity)",785.2171002887669
+NJ,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",318.87407576627925
+NJ,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",467.4348311319229
+NJ,gain_from,`0020 Forest (presnfcd is null),325512.1905248117
+NJ,gain_from,`0020 Forest (presnfcd is null),58506.712336148295
+NJ,gain_from,`0020 Forest (presnfcd is null),931.3887941069727
+NJ,gain_from,`0022 Noncensus water (presnfcd is null),206.58192265064315
+NM,loss_to,`0001 Agricultural land,3524.2406517671407
+NM,loss_to,`0003  Pasture (improved through cultural practices),2648.633775728543
+NM,loss_to,`0009 Rangeland,2632.405113897567
+NM,loss_to,`0009 Rangeland,3928.0481339933776
+NM,loss_to,`0009 Rangeland,177048.83325135772
+NM,loss_to,`0010 Developed,1708.949368513637
+NM,loss_to,`0010 Developed,1448.9861787126035
+NM,loss_to,`0010 Developed,5804.774955829217
+NM,loss_to,"`0011 Cultural (business, residential, other intense human activity)",397.66126126126125
+NM,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",778.1548764033066
+NM,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",5404.516328103386
+NM,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",308.20287970731846
+NM,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1661.1429913195204
+NM,loss_to,`0016 Nonvegetated,214.02043613348124
+NM,loss_to,`0019 Nonforest,164.25256748151605
+NM,loss_to,`0019 Nonforest,188.70619099941356
+NM,loss_to,`0020 Forest (presnfcd is null),578966.3782764262
+NM,loss_to,`0020 Forest (presnfcd is null),199063.31405633103
+NM,loss_to,`0020 Forest (presnfcd is null),2309735.4374852167
+NM,gain_from,`0003  Pasture (improved through cultural practices),200.05211182546083
+NM,gain_from,`0003  Pasture (improved through cultural practices),1217.6380136714233
+NM,gain_from,`0004 Idle farmland,261.65878946302814
+NM,gain_from,`0009 Rangeland,3736.3068331649442
+NM,gain_from,`0009 Rangeland,5226.240862487211
+NM,gain_from,`0009 Rangeland,131353.03478597334
+NM,gain_from,`0010 Developed,172.2397080624929
+NM,gain_from,`0010 Developed,1230.8406376914481
+NM,gain_from,"`0011 Cultural (business, residential, other intense human activity)",3430.1548036790637
+NM,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",162.20705787396898
+NM,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",4645.450803777104
+NM,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",98.10984315283063
+NM,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",201.767813693243
+NM,gain_from,`0016 Nonvegetated,801.3170690091112
+NM,gain_from,`0020 Forest (presnfcd is null),559724.4651625043
+NM,gain_from,`0020 Forest (presnfcd is null),207233.02706843062
+NM,gain_from,`0020 Forest (presnfcd is null),2320807.6375870393
+NM,gain_from,`0021 Nonforest (presnfcd is null),806.8816442733545
+NM,gain_from,`0021 Nonforest (presnfcd is null),4014.2677554460597
+NM,gain_from,`0022 Noncensus water (presnfcd is null),248.87163430118636
+NV,loss_to,`0007 Maintained wildlife opening,613.6471135732364
+NV,loss_to,`0007 Maintained wildlife opening,1669.5996412019545
+NV,loss_to,`0009 Rangeland,2063.9451777550853
+NV,loss_to,`0009 Rangeland,5380.769043635824
+NV,loss_to,`0009 Rangeland,34522.01884614143
+NV,loss_to,`0010 Developed,355.1089015151515
+NV,loss_to,"`0011 Cultural (business, residential, other intense human activity)",104.8515609922383
+NV,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",315.61885279934796
+NV,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1002.6958711804524
+NV,loss_to,`0016 Nonvegetated,110.42823660164342
+NV,loss_to,`0020 Forest (presnfcd is null),27500.165603627964
+NV,loss_to,`0020 Forest (presnfcd is null),195829.50021104672
+NV,loss_to,`0020 Forest (presnfcd is null),949162.02467845
+NV,gain_from,`0009 Rangeland,2017.098549458955
+NV,gain_from,`0009 Rangeland,3099.9082309777355
+NV,gain_from,`0009 Rangeland,22241.71810788552
+NV,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",82.98251463891872
+NV,gain_from,`0020 Forest (presnfcd is null),26948.861445176342
+NV,gain_from,`0020 Forest (presnfcd is null),209220.6257638187
+NV,gain_from,`0020 Forest (presnfcd is null),936322.2032841295
+NV,gain_from,`0021 Nonforest (presnfcd is null),7.8293734504132235
+NV,gain_from,`0021 Nonforest (presnfcd is null),611.4736660409499
+NV,gain_from,`0021 Nonforest (presnfcd is null),3238.2126335367043
+NY,loss_to,`0001 Agricultural land,1526.9085942579757
+NY,loss_to,`0002 Cropland,6589.651817743299
+NY,loss_to,`0003  Pasture (improved through cultural practices),1186.1872146290486
+NY,loss_to,`0004 Idle farmland,1276.5216607634034
+NY,loss_to,`0007 Maintained wildlife opening,136.78694088094548
+NY,loss_to,`0009 Rangeland,242.97995240507973
+NY,loss_to,`0010 Developed,818.0081139887784
+NY,loss_to,`0010 Developed,0.7930643306789251
+NY,loss_to,"`0011 Cultural (business, residential, other intense human activity)",8810.64924669172
+NY,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",5469.488170325136
+NY,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",532.7966753816671
+NY,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1000.7039751832992
+NY,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",210.73709165870258
+NY,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",964.1536432583875
+NY,loss_to,`0017 Wetland,768.1210794304715
+NY,loss_to,`0017 Wetland,50.126258782201404
+NY,loss_to,`0020 Forest (presnfcd is null),2172045.9890611526
+NY,loss_to,`0020 Forest (presnfcd is null),445493.8768468594
+NY,loss_to,`0020 Forest (presnfcd is null),2855.328318507546
+NY,loss_to,`0022 Noncensus water (presnfcd is null),872.2119300544734
+NY,loss_to,`0023 Census water (presnfcd is null),349.979989150138
+NY,gain_from,`0001 Agricultural land,1178.1698395530466
+NY,gain_from,`0002 Cropland,3533.603991457244
+NY,gain_from,`0002 Cropland,44.46821986563936
+NY,gain_from,`0003  Pasture (improved through cultural practices),817.9525739399212
+NY,gain_from,`0004 Idle farmland,11983.726987179696
+NY,gain_from,`0007 Maintained wildlife opening,109.34159578534474
+NY,gain_from,`0010 Developed,1324.6585544672055
+NY,gain_from,`0010 Developed,14.384009919176584
+NY,gain_from,"`0011 Cultural (business, residential, other intense human activity)",6817.32523679747
+NY,gain_from,"`0011 Cultural (business, residential, other intense human activity)",335.352522575715
+NY,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",3639.4117113975776
+NY,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",119.42248262621467
+NY,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1621.9738390250209
+NY,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",668.3292840370352
+NY,gain_from,`0017 Wetland,2007.7600967510757
+NY,gain_from,`0017 Wetland,1006.410698179539
+NY,gain_from,`0020 Forest (presnfcd is null),2161102.714437561
+NY,gain_from,`0020 Forest (presnfcd is null),456665.8842866953
+NY,gain_from,`0020 Forest (presnfcd is null),2626.595502262927
+NY,gain_from,`0022 Noncensus water (presnfcd is null),633.1509889641525
+NY,gain_from,`0023 Census water (presnfcd is null),50.17901496612051
+OH,loss_to,`0001 Agricultural land,1248.0473189656052
+OH,loss_to,`0001 Agricultural land,8.466233904154885
+OH,loss_to,`0002 Cropland,3677.476798640645
+OH,loss_to,`0003  Pasture (improved through cultural practices),1738.4955351286471
+OH,loss_to,`0004 Idle farmland,3814.2608620908754
+OH,loss_to,`0010 Developed,4045.401862942056
+OH,loss_to,`0010 Developed,214.600805514324
+OH,loss_to,"`0011 Cultural (business, residential, other intense human activity)",9131.331256465031
+OH,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",3704.161849978546
+OH,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",15.965419539085183
+OH,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",483.9070551695404
+OH,loss_to,`0020 Forest (presnfcd is null),1031374.7441090377
+OH,loss_to,`0020 Forest (presnfcd is null),38639.12713274031
+OH,loss_to,`0022 Noncensus water (presnfcd is null),507.6376002965494
+OH,loss_to,`0023 Census water (presnfcd is null),15.977252428209459
+OH,loss_to,`0023 Census water (presnfcd is null),17.978370289646953
+OH,gain_from,`0001 Agricultural land,299.76614708155097
+OH,gain_from,`0002 Cropland,553.5676018677148
+OH,gain_from,`0003  Pasture (improved through cultural practices),1707.9576342351925
+OH,gain_from,`0004 Idle farmland,3722.212616596516
+OH,gain_from,`0007 Maintained wildlife opening,370.85296830234654
+OH,gain_from,`0007 Maintained wildlife opening,397.24076297569326
+OH,gain_from,`0010 Developed,1430.35822797617
+OH,gain_from,`0010 Developed,89.7647373440529
+OH,gain_from,"`0011 Cultural (business, residential, other intense human activity)",3592.1656786152375
+OH,gain_from,"`0011 Cultural (business, residential, other intense human activity)",241.13528948321675
+OH,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",2132.9712900254926
+OH,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",3307.8000255783772
+OH,gain_from,`0020 Forest (presnfcd is null),1031345.9487115678
+OH,gain_from,`0020 Forest (presnfcd is null),38667.922530210206
+OH,gain_from,`0022 Noncensus water (presnfcd is null),55.653187077837245
+OK,loss_to,`0001 Agricultural land,1763.6591376645183
+OK,loss_to,`0001 Agricultural land,2230.1356134124044
+OK,loss_to,`0002 Cropland,701.4953898017475
+OK,loss_to,`0002 Cropland,86.14617591900826
+OK,loss_to,`0002 Cropland,2244.9510747418176
+OK,loss_to,`0003  Pasture (improved through cultural practices),29915.246086108808
+OK,loss_to,`0003  Pasture (improved through cultural practices),49998.68186906483
+OK,loss_to,`0004 Idle farmland,33.200840879297566
+OK,loss_to,`0004 Idle farmland,2286.835294957423
+OK,loss_to,`0009 Rangeland,1330.730950776655
+OK,loss_to,`0009 Rangeland,9721.863251349312
+OK,loss_to,`0010 Developed,735.1252289836663
+OK,loss_to,`0010 Developed,829.6508030631361
+OK,loss_to,"`0011 Cultural (business, residential, other intense human activity)",4858.83901286764
+OK,loss_to,"`0011 Cultural (business, residential, other intense human activity)",4111.62831866574
+OK,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",4925.677559314751
+OK,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",3432.973319692021
+OK,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1555.768819122193
+OK,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",243.12423034975853
+OK,loss_to,`0020 Forest (presnfcd is null),1086160.296789625
+OK,loss_to,`0020 Forest (presnfcd is null),34504.36692989008
+OK,loss_to,`0020 Forest (presnfcd is null),462347.3196876328
+OK,loss_to,`0022 Noncensus water (presnfcd is null),672.4009795093322
+OK,loss_to,`0022 Noncensus water (presnfcd is null),365.2077958077958
+OK,loss_to,`0023 Census water (presnfcd is null),884.7525046477988
+OK,loss_to,`0023 Census water (presnfcd is null),408.98820067027816
+OK,gain_from,`0001 Agricultural land,684.320336532911
+OK,gain_from,`0001 Agricultural land,9.730061577681097
+OK,gain_from,`0002 Cropland,1374.2597431743225
+OK,gain_from,`0002 Cropland,1441.213911329381
+OK,gain_from,`0003  Pasture (improved through cultural practices),9552.921311826603
+OK,gain_from,`0003  Pasture (improved through cultural practices),6727.224672763487
+OK,gain_from,`0004 Idle farmland,4633.59329678125
+OK,gain_from,`0004 Idle farmland,4127.55472812762
+OK,gain_from,`0007 Maintained wildlife opening,663.6561007603103
+OK,gain_from,`0007 Maintained wildlife opening,410.38033989028185
+OK,gain_from,`0009 Rangeland,611.6821471904841
+OK,gain_from,`0009 Rangeland,3367.448752736319
+OK,gain_from,`0010 Developed,14.985316365519637
+OK,gain_from,`0010 Developed,41.77373905754895
+OK,gain_from,"`0011 Cultural (business, residential, other intense human activity)",1591.9941013839798
+OK,gain_from,"`0011 Cultural (business, residential, other intense human activity)",1197.511622287569
+OK,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",1391.3304957462897
+OK,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",832.1375078762261
+OK,gain_from,`0017 Wetland,200.3889931114989
+OK,gain_from,`0020 Forest (presnfcd is null),1112927.245386699
+OK,gain_from,`0020 Forest (presnfcd is null),33116.609822368395
+OK,gain_from,`0020 Forest (presnfcd is null),436968.1281980806
+OK,gain_from,`0022 Noncensus water (presnfcd is null),372.3633467032167
+OK,gain_from,`0022 Noncensus water (presnfcd is null),200.43987950786558
+OK,gain_from,`0023 Census water (presnfcd is null),721.7315926091301
+OR,loss_to,`0001 Agricultural land,89.28813573687407
+OR,loss_to,`0001 Agricultural land,213.00698661985308
+OR,loss_to,`0002 Cropland,129.34918723777588
+OR,loss_to,`0002 Cropland,2.178141689547285
+OR,loss_to,`0003  Pasture (improved through cultural practices),599.0361703123675
+OR,loss_to,`0003  Pasture (improved through cultural practices),40.582801919159834
+OR,loss_to,`0003  Pasture (improved through cultural practices),21.427642781812146
+OR,loss_to,`0004 Idle farmland,24.523626966909486
+OR,loss_to,`0009 Rangeland,7674.801427246033
+OR,loss_to,`0009 Rangeland,1918.1902444274283
+OR,loss_to,`0009 Rangeland,34385.07774329039
+OR,loss_to,`0010 Developed,144.08963177457832
+OR,loss_to,`0010 Developed,15.347730528163456
+OR,loss_to,"`0011 Cultural (business, residential, other intense human activity)",3711.567552294809
+OR,loss_to,"`0011 Cultural (business, residential, other intense human activity)",1541.8776567430518
+OR,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",7509.554627047644
+OR,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",45.30620779000083
+OR,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",515.0879267814653
+OR,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",345.6969664153134
+OR,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",194.71225284796364
+OR,loss_to,`0016 Nonvegetated,45.224297362445455
+OR,loss_to,`0016 Nonvegetated,245.32258173054663
+OR,loss_to,`0016 Nonvegetated,4.560502047076445
+OR,loss_to,`0017 Wetland,172.9220836462684
+OR,loss_to,`0017 Wetland,79.21899725344112
+OR,loss_to,`0017 Wetland,156.59220293346357
+OR,loss_to,`0018 Beach,81.83129041978925
+OR,loss_to,`0019 Nonforest,92.62998842726657
+OR,loss_to,`0020 Forest (presnfcd is null),2315644.383098407
+OR,loss_to,`0020 Forest (presnfcd is null),274189.8622112751
+OR,loss_to,`0020 Forest (presnfcd is null),253566.37779639737
+OR,loss_to,`0022 Noncensus water (presnfcd is null),439.2411811744135
+OR,loss_to,`0022 Noncensus water (presnfcd is null),109.87242783492516
+OR,loss_to,`0022 Noncensus water (presnfcd is null),124.64643563186834
+OR,loss_to,`0023 Census water (presnfcd is null),53.061855654319615
+OR,loss_to,`0023 Census water (presnfcd is null),199.71258210741414
+OR,gain_from,`0001 Agricultural land,137.2680153722499
+OR,gain_from,`0002 Cropland,122.6007750713058
+OR,gain_from,`0003  Pasture (improved through cultural practices),1462.376427728689
+OR,gain_from,`0003  Pasture (improved through cultural practices),515.8999772755606
+OR,gain_from,`0004 Idle farmland,888.5613290414384
+OR,gain_from,`0009 Rangeland,7130.570099682544
+OR,gain_from,`0009 Rangeland,2649.439368559814
+OR,gain_from,`0009 Rangeland,45230.80065931342
+OR,gain_from,`0010 Developed,453.27644501651935
+OR,gain_from,`0010 Developed,497.69463686963473
+OR,gain_from,"`0011 Cultural (business, residential, other intense human activity)",1541.505716926391
+OR,gain_from,"`0011 Cultural (business, residential, other intense human activity)",85.61469434700427
+OR,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",10841.6596232362
+OR,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",266.44559273621724
+OR,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",713.4281603797857
+OR,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",453.2493072321721
+OR,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",468.22519500865593
+OR,gain_from,`0016 Nonvegetated,689.6258389094759
+OR,gain_from,`0016 Nonvegetated,2107.4403046617053
+OR,gain_from,`0016 Nonvegetated,189.36852869786821
+OR,gain_from,`0017 Wetland,92.80231678231706
+OR,gain_from,`0017 Wetland,401.9588873670564
+OR,gain_from,`0018 Beach,13.408811958144621
+OR,gain_from,`0019 Nonforest,192.1509243857971
+OR,gain_from,`0019 Nonforest,480.2349142449316
+OR,gain_from,`0020 Forest (presnfcd is null),2313111.2467528395
+OR,gain_from,`0020 Forest (presnfcd is null),283044.31720316276
+OR,gain_from,`0020 Forest (presnfcd is null),247245.0591500772
+OR,gain_from,`0022 Noncensus water (presnfcd is null),572.4790704334182
+OR,gain_from,`0022 Noncensus water (presnfcd is null),583.7222794540479
+OR,gain_from,`0023 Census water (presnfcd is null),1508.0918245391028
+OR,gain_from,`0023 Census water (presnfcd is null),927.1643674643333
+PA,loss_to,`0001 Agricultural land,2277.6905329675565
+PA,loss_to,`0002 Cropland,3482.8234913898905
+PA,loss_to,`0003  Pasture (improved through cultural practices),2161.6864355897833
+PA,loss_to,`0004 Idle farmland,2314.6640117916513
+PA,loss_to,`0010 Developed,1403.3683128476928
+PA,loss_to,"`0011 Cultural (business, residential, other intense human activity)",9373.541595556648
+PA,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",9192.423771762205
+PA,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",73.57103816748834
+PA,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1847.9289601248981
+PA,loss_to,`0017 Wetland,1052.6075863400415
+PA,loss_to,`0020 Forest (presnfcd is null),2284407.9579027435
+PA,loss_to,`0020 Forest (presnfcd is null),92655.91322859575
+PA,loss_to,`0020 Forest (presnfcd is null),5127.650444357712
+PA,loss_to,`0022 Noncensus water (presnfcd is null),344.1583209173329
+PA,gain_from,`0001 Agricultural land,351.4507478117619
+PA,gain_from,`0002 Cropland,2468.5314295202074
+PA,gain_from,`0003  Pasture (improved through cultural practices),195.40549213106084
+PA,gain_from,`0004 Idle farmland,5447.559434932651
+PA,gain_from,`0007 Maintained wildlife opening,281.29200277131275
+PA,gain_from,`0010 Developed,2415.814038023798
+PA,gain_from,"`0011 Cultural (business, residential, other intense human activity)",5046.082752190438
+PA,gain_from,"`0011 Cultural (business, residential, other intense human activity)",72.12909510276816
+PA,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",4295.580597261496
+PA,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1914.0265684480805
+PA,gain_from,`0020 Forest (presnfcd is null),2284758.674585451
+PA,gain_from,`0020 Forest (presnfcd is null),92694.1890204631
+PA,gain_from,`0020 Forest (presnfcd is null),4738.6579697831085
+PA,gain_from,`0022 Noncensus water (presnfcd is null),288.2258756970783
+RI,loss_to,"`0011 Cultural (business, residential, other intense human activity)",921.2875261794625
+RI,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",7.997261689250561
+RI,loss_to,`0020 Forest (presnfcd is null),51670.74284871701
+RI,loss_to,`0020 Forest (presnfcd is null),2983.8933105031115
+RI,loss_to,`0020 Forest (presnfcd is null),297.1302419946843
+RI,gain_from,`0002 Cropland,6.0877858811867505
+RI,gain_from,`0004 Idle farmland,417.49768831212987
+RI,gain_from,"`0011 Cultural (business, residential, other intense human activity)",921.1143028536723
+RI,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",14.542229218579699
+RI,gain_from,`0020 Forest (presnfcd is null),51670.74284871701
+RI,gain_from,`0020 Forest (presnfcd is null),2983.8933105031115
+RI,gain_from,`0020 Forest (presnfcd is null),297.1302419946843
+RI,gain_from,`0022 Noncensus water (presnfcd is null),108.918361863935
+SC,loss_to,`0001 Agricultural land,7426.197471040933
+SC,loss_to,`0002 Cropland,2979.3598867013498
+SC,loss_to,`0003  Pasture (improved through cultural practices),5171.213351340274
+SC,loss_to,`0004 Idle farmland,333.51303839699364
+SC,loss_to,`0010 Developed,6793.763124527663
+SC,loss_to,"`0011 Cultural (business, residential, other intense human activity)",23437.620299992894
+SC,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",7590.965107230992
+SC,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",36.320938991663816
+SC,loss_to,`0020 Forest (presnfcd is null),2244721.8158696885
+SC,loss_to,`0020 Forest (presnfcd is null),31364.31748973136
+SC,loss_to,`0020 Forest (presnfcd is null),2315.199221855749
+SC,loss_to,`0022 Noncensus water (presnfcd is null),216.74167689156636
+SC,loss_to,`0023 Census water (presnfcd is null),222.1658789559311
+SC,gain_from,`0001 Agricultural land,815.1789920671116
+SC,gain_from,`0002 Cropland,7053.482548241298
+SC,gain_from,`0003  Pasture (improved through cultural practices),7447.349275504513
+SC,gain_from,`0004 Idle farmland,11622.535417079678
+SC,gain_from,`0007 Maintained wildlife opening,4998.159830878271
+SC,gain_from,`0010 Developed,2303.0166399025634
+SC,gain_from,"`0011 Cultural (business, residential, other intense human activity)",7073.333723013818
+SC,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",5283.507176729323
+SC,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",44.077856291816055
+SC,gain_from,`0017 Wetland,340.4015449574022
+SC,gain_from,`0020 Forest (presnfcd is null),2239881.445485048
+SC,gain_from,`0020 Forest (presnfcd is null),31106.45097106266
+SC,gain_from,`0020 Forest (presnfcd is null),7413.436125165041
+SC,gain_from,`0022 Noncensus water (presnfcd is null),799.5355582985629
+SC,gain_from,`0023 Census water (presnfcd is null),22.033168692743505
+SD,loss_to,`0002 Cropland,818.5660024644363
+SD,loss_to,`0003  Pasture (improved through cultural practices),284.8696664437874
+SD,loss_to,`0009 Rangeland,534.827922372243
+SD,loss_to,`0009 Rangeland,218.5450393144467
+SD,loss_to,`0010 Developed,69.2079811823383
+SD,loss_to,"`0011 Cultural (business, residential, other intense human activity)",911.4203400123124
+SD,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",640.4558182690772
+SD,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",47.0652036923591
+SD,loss_to,`0020 Forest (presnfcd is null),254593.790911358
+SD,loss_to,`0020 Forest (presnfcd is null),5387.501385064276
+SD,loss_to,`0020 Forest (presnfcd is null),14773.198344992856
+SD,loss_to,`0022 Noncensus water (presnfcd is null),3.7750225333318057
+SD,gain_from,`0001 Agricultural land,399.47476763892155
+SD,gain_from,`0002 Cropland,759.3295279249936
+SD,gain_from,`0003  Pasture (improved through cultural practices),1457.4770034198796
+SD,gain_from,`0009 Rangeland,10554.374104681705
+SD,gain_from,`0009 Rangeland,212.47434377793428
+SD,gain_from,`0009 Rangeland,946.0140498940054
+SD,gain_from,`0010 Developed,2.7533577364487383
+SD,gain_from,"`0011 Cultural (business, residential, other intense human activity)",327.3980360248568
+SD,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",221.983274861515
+SD,gain_from,`0020 Forest (presnfcd is null),254806.59891927804
+SD,gain_from,`0020 Forest (presnfcd is null),5387.501385064276
+SD,gain_from,`0020 Forest (presnfcd is null),14560.390337072815
+SD,gain_from,`0022 Noncensus water (presnfcd is null),214.75777606490888
+SD,gain_from,`0023 Census water (presnfcd is null),227.76227138953124
+TN,loss_to,`0001 Agricultural land,2352.8111349967576
+TN,loss_to,`0002 Cropland,4529.672521385735
+TN,loss_to,`0003  Pasture (improved through cultural practices),10095.67593469068
+TN,loss_to,`0004 Idle farmland,1564.074026618918
+TN,loss_to,`0007 Maintained wildlife opening,229.22444383697095
+TN,loss_to,`0009 Rangeland,1173.6316290649218
+TN,loss_to,`0010 Developed,5609.786216012343
+TN,loss_to,"`0011 Cultural (business, residential, other intense human activity)",17877.781774044153
+TN,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",6588.949855322058
+TN,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",106.74112182068941
+TN,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",234.89122921095728
+TN,loss_to,`0020 Forest (presnfcd is null),1680632.9796073963
+TN,loss_to,`0020 Forest (presnfcd is null),75363.37588725892
+TN,loss_to,`0020 Forest (presnfcd is null),2477.5838693724477
+TN,loss_to,`0022 Noncensus water (presnfcd is null),1271.7279327455847
+TN,loss_to,`0023 Census water (presnfcd is null),292.63238359750164
+TN,gain_from,`0001 Agricultural land,1243.2659315231256
+TN,gain_from,`0002 Cropland,10103.285598957313
+TN,gain_from,`0003  Pasture (improved through cultural practices),8638.284240343928
+TN,gain_from,`0003  Pasture (improved through cultural practices),188.21092207840817
+TN,gain_from,`0004 Idle farmland,7309.855355274596
+TN,gain_from,`0007 Maintained wildlife opening,933.7966628754104
+TN,gain_from,`0010 Developed,147.82548008705533
+TN,gain_from,"`0011 Cultural (business, residential, other intense human activity)",2615.6352879090464
+TN,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",4480.360518027624
+TN,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",31.914839703745606
+TN,gain_from,`0017 Wetland,1124.1994305466865
+TN,gain_from,`0020 Forest (presnfcd is null),1675155.4847326283
+TN,gain_from,`0020 Forest (presnfcd is null),76464.08095638777
+TN,gain_from,`0020 Forest (presnfcd is null),6854.373675011553
+TN,gain_from,`0022 Noncensus water (presnfcd is null),315.1840733466235
+TN,gain_from,`0022 Noncensus water (presnfcd is null),12.582315931055584
+TN,gain_from,`0023 Census water (presnfcd is null),0.08586914754173455
+TX,loss_to,`0001 Agricultural land,4038.5687342890456
+TX,loss_to,`0002 Cropland,2649.419385782484
+TX,loss_to,`0003  Pasture (improved through cultural practices),19670.83306935937
+TX,loss_to,`0003  Pasture (improved through cultural practices),1058.1692526522302
+TX,loss_to,`0004 Idle farmland,956.8181787701312
+TX,loss_to,`0010 Developed,10115.93736739161
+TX,loss_to,"`0011 Cultural (business, residential, other intense human activity)",24176.570332015777
+TX,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",7227.264751891064
+TX,loss_to,`0020 Forest (presnfcd is null),2114098.2955483887
+TX,loss_to,`0020 Forest (presnfcd is null),40855.872952207916
+TX,loss_to,`0020 Forest (presnfcd is null),852.4141201920743
+TX,loss_to,`0022 Noncensus water (presnfcd is null),2420.48787435385
+TX,loss_to,`0023 Census water (presnfcd is null),2142.9646079060553
+TX,gain_from,`0001 Agricultural land,264.6927391842679
+TX,gain_from,`0002 Cropland,1173.7229907417104
+TX,gain_from,`0003  Pasture (improved through cultural practices),13566.692998881277
+TX,gain_from,`0004 Idle farmland,877.5030451626855
+TX,gain_from,`0010 Developed,1809.87716150444
+TX,gain_from,"`0011 Cultural (business, residential, other intense human activity)",6351.579987016875
+TX,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",3352.360314497646
+TX,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",151.1260939631011
+TX,gain_from,`0017 Wetland,262.0889281550564
+TX,gain_from,`0020 Forest (presnfcd is null),2113929.5378902825
+TX,gain_from,`0020 Forest (presnfcd is null),41877.0447305064
+TX,gain_from,`0022 Noncensus water (presnfcd is null),597.7946178393964
+UT,loss_to,`0001 Agricultural land,1204.3932802440884
+UT,loss_to,`0003  Pasture (improved through cultural practices),3486.3955476605906
+UT,loss_to,`0009 Rangeland,3518.853195228831
+UT,loss_to,`0009 Rangeland,4659.451058290373
+UT,loss_to,`0009 Rangeland,64404.72569693406
+UT,loss_to,`0010 Developed,167.1963270466401
+UT,loss_to,`0010 Developed,856.4962031489176
+UT,loss_to,"`0011 Cultural (business, residential, other intense human activity)",199.4601947652032
+UT,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",200.71045634634214
+UT,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",0.3069964148351649
+UT,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",896.9649660798937
+UT,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",456.76634109691963
+UT,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1866.4277268077194
+UT,loss_to,`0016 Nonvegetated,154.35456583791208
+UT,loss_to,`0017 Wetland,131.3131966470095
+UT,loss_to,`0020 Forest (presnfcd is null),351881.14323081577
+UT,loss_to,`0020 Forest (presnfcd is null),191294.95931482795
+UT,loss_to,`0020 Forest (presnfcd is null),1141120.1308480187
+UT,gain_from,`0003  Pasture (improved through cultural practices),466.7503100849155
+UT,gain_from,`0009 Rangeland,3282.684012363502
+UT,gain_from,`0009 Rangeland,4079.111233492189
+UT,gain_from,`0009 Rangeland,29547.170386560727
+UT,gain_from,`0010 Developed,145.45284199097816
+UT,gain_from,`0010 Developed,86.4931296864152
+UT,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",553.828360020745
+UT,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",199.09634733659536
+UT,gain_from,`0020 Forest (presnfcd is null),338679.30336406466
+UT,gain_from,`0020 Forest (presnfcd is null),200202.39686474233
+UT,gain_from,`0020 Forest (presnfcd is null),1145414.5331648553
+UT,gain_from,`0021 Nonforest (presnfcd is null),1402.1756259135823
+UT,gain_from,`0021 Nonforest (presnfcd is null),1018.2934316807302
+UT,gain_from,`0021 Nonforest (presnfcd is null),2881.4397838038994
+UT,gain_from,`0022 Noncensus water (presnfcd is null),30.546398434101782
+UT,gain_from,`0022 Noncensus water (presnfcd is null),189.0663373330855
+VA,loss_to,`0001 Agricultural land,1928.642085689977
+VA,loss_to,`0002 Cropland,5470.41387359201
+VA,loss_to,`0003  Pasture (improved through cultural practices),7020.18934281077
+VA,loss_to,`0004 Idle farmland,1708.0157530490123
+VA,loss_to,`0009 Rangeland,244.83236039752578
+VA,loss_to,`0010 Developed,9693.613028974483
+VA,loss_to,"`0011 Cultural (business, residential, other intense human activity)",18288.17928868381
+VA,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",9885.02110433035
+VA,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",723.1087347129996
+VA,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",875.8495062715444
+VA,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1.8401384275732722
+VA,loss_to,`0020 Forest (presnfcd is null),3093586.3479312207
+VA,loss_to,`0020 Forest (presnfcd is null),118595.68663221685
+VA,loss_to,`0020 Forest (presnfcd is null),20905.27077316858
+VA,loss_to,`0022 Noncensus water (presnfcd is null),480.9482860516241
+VA,loss_to,`0023 Census water (presnfcd is null),22.865109334236106
+VA,gain_from,`0001 Agricultural land,70.37667301129375
+VA,gain_from,`0002 Cropland,6210.15615989417
+VA,gain_from,`0003  Pasture (improved through cultural practices),7876.290146029107
+VA,gain_from,`0004 Idle farmland,6857.088406816233
+VA,gain_from,`0004 Idle farmland,1182.9883815964463
+VA,gain_from,`0007 Maintained wildlife opening,530.7021829729157
+VA,gain_from,`0010 Developed,2908.0651460423805
+VA,gain_from,`0010 Developed,162.75562848749354
+VA,gain_from,"`0011 Cultural (business, residential, other intense human activity)",4561.31149660645
+VA,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",7664.3531622246355
+VA,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",216.7570425335912
+VA,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",302.28308291978806
+VA,gain_from,`0017 Wetland,1209.3824542332284
+VA,gain_from,`0017 Wetland,46.932841376335105
+VA,gain_from,`0020 Forest (presnfcd is null),3094150.586145122
+VA,gain_from,`0020 Forest (presnfcd is null),117744.0190010438
+VA,gain_from,`0020 Forest (presnfcd is null),21192.700190440522
+VA,gain_from,`0022 Noncensus water (presnfcd is null),95.68052884833965
+VA,gain_from,`0023 Census water (presnfcd is null),292.6117215578868
+VT,loss_to,`0001 Agricultural land,843.6341336653315
+VT,loss_to,`0002 Cropland,49.030523256038705
+VT,loss_to,`0003  Pasture (improved through cultural practices),480.1262315854055
+VT,loss_to,`0004 Idle farmland,238.0854836892271
+VT,loss_to,`0010 Developed,745.2994179793609
+VT,loss_to,"`0011 Cultural (business, residential, other intense human activity)",2474.060369642413
+VT,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",1113.6942242968926
+VT,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1117.809870356948
+VT,loss_to,`0020 Forest (presnfcd is null),617491.7153002699
+VT,loss_to,`0020 Forest (presnfcd is null),31721.797958953783
+VT,loss_to,`0020 Forest (presnfcd is null),918.3590485290305
+VT,loss_to,`0022 Noncensus water (presnfcd is null),141.86947664464847
+VT,loss_to,`0022 Noncensus water (presnfcd is null),60.279582741611264
+VT,gain_from,`0002 Cropland,602.234781757469
+VT,gain_from,`0003  Pasture (improved through cultural practices),942.1243149572522
+VT,gain_from,`0004 Idle farmland,2888.6199117373653
+VT,gain_from,`0010 Developed,26.96185710246804
+VT,gain_from,"`0011 Cultural (business, residential, other intense human activity)",1649.0538579264842
+VT,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",171.58655599593754
+VT,gain_from,`0017 Wetland,1215.060237709678
+VT,gain_from,`0020 Forest (presnfcd is null),617248.1824830958
+VT,gain_from,`0020 Forest (presnfcd is null),31965.33077612794
+VT,gain_from,`0020 Forest (presnfcd is null),918.3590485290305
+VT,gain_from,`0022 Noncensus water (presnfcd is null),20.953207040447378
+VT,gain_from,`0022 Noncensus water (presnfcd is null),14.958653107320647
+WA,loss_to,`0001 Agricultural land,620.8391197350165
+WA,loss_to,`0002 Cropland,174.17741421685804
+WA,loss_to,`0003  Pasture (improved through cultural practices),2198.379586921976
+WA,loss_to,`0003  Pasture (improved through cultural practices),129.8165670748331
+WA,loss_to,`0004 Idle farmland,10.791999258114329
+WA,loss_to,`0009 Rangeland,4679.831359325688
+WA,loss_to,`0009 Rangeland,4780.684201320822
+WA,loss_to,`0009 Rangeland,2533.897129653817
+WA,loss_to,`0010 Developed,1899.8897610406273
+WA,loss_to,`0010 Developed,27.16912440853692
+WA,loss_to,"`0011 Cultural (business, residential, other intense human activity)",2684.865849888411
+WA,loss_to,"`0011 Cultural (business, residential, other intense human activity)",22.827405663596533
+WA,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",6111.182743866033
+WA,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",59.18151253783333
+WA,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",569.5084578316075
+WA,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",41.37619340729141
+WA,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",2.8751657190086912
+WA,loss_to,`0016 Nonvegetated,115.88380787397071
+WA,loss_to,`0016 Nonvegetated,365.8546767974187
+WA,loss_to,`0016 Nonvegetated,97.8822283587069
+WA,loss_to,`0017 Wetland,1154.224130197142
+WA,loss_to,`0017 Wetland,380.43034782880574
+WA,loss_to,`0017 Wetland,970.1021689071339
+WA,loss_to,`0019 Nonforest,146.4210385441262
+WA,loss_to,`0020 Forest (presnfcd is null),1696009.0794403227
+WA,loss_to,`0020 Forest (presnfcd is null),379992.28813954385
+WA,loss_to,`0020 Forest (presnfcd is null),51957.312554205724
+WA,loss_to,`0022 Noncensus water (presnfcd is null),1718.4156417824925
+WA,loss_to,`0022 Noncensus water (presnfcd is null),325.47693953983236
+WA,loss_to,`0022 Noncensus water (presnfcd is null),29.602597504997867
+WA,loss_to,`0023 Census water (presnfcd is null),1858.4634247988702
+WA,loss_to,`0023 Census water (presnfcd is null),103.40080204117338
+WA,loss_to,`0023 Census water (presnfcd is null),81.85070176856502
+WA,gain_from,`0001 Agricultural land,50.53806644547494
+WA,gain_from,`0002 Cropland,447.9726114759412
+WA,gain_from,`0003  Pasture (improved through cultural practices),2153.94431408528
+WA,gain_from,`0003  Pasture (improved through cultural practices),27.556595326201634
+WA,gain_from,`0009 Rangeland,9038.229641813457
+WA,gain_from,`0009 Rangeland,317.09200241855945
+WA,gain_from,`0009 Rangeland,587.6791204602921
+WA,gain_from,`0010 Developed,1026.972008914483
+WA,gain_from,`0010 Developed,89.55878275426862
+WA,gain_from,"`0011 Cultural (business, residential, other intense human activity)",3721.559824308354
+WA,gain_from,"`0011 Cultural (business, residential, other intense human activity)",543.7406188806438
+WA,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",6819.107783901468
+WA,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",158.93864796076627
+WA,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",39.42413845839181
+WA,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",1221.0940728024295
+WA,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",227.01576486616727
+WA,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",276.3445382096404
+WA,gain_from,`0016 Nonvegetated,815.1608929995275
+WA,gain_from,`0016 Nonvegetated,2528.4255362477707
+WA,gain_from,`0016 Nonvegetated,188.16586374418
+WA,gain_from,`0017 Wetland,39.502328885384635
+WA,gain_from,`0017 Wetland,131.87106478550507
+WA,gain_from,`0020 Forest (presnfcd is null),1694951.324443541
+WA,gain_from,`0020 Forest (presnfcd is null),386015.7016836809
+WA,gain_from,`0020 Forest (presnfcd is null),46991.654006850345
+WA,gain_from,`0022 Noncensus water (presnfcd is null),904.6121413278147
+WA,gain_from,`0022 Noncensus water (presnfcd is null),433.88415630953705
+WA,gain_from,`0022 Noncensus water (presnfcd is null),197.2238380878044
+WA,gain_from,`0023 Census water (presnfcd is null),1560.8853550667811
+WA,gain_from,`0023 Census water (presnfcd is null),497.0097492054781
+WI,loss_to,`0001 Agricultural land,891.572727135665
+WI,loss_to,`0002 Cropland,4710.4389770290745
+WI,loss_to,`0003  Pasture (improved through cultural practices),1845.273013718722
+WI,loss_to,`0003  Pasture (improved through cultural practices),62.903054985569156
+WI,loss_to,`0004 Idle farmland,1037.483454145075
+WI,loss_to,`0007 Maintained wildlife opening,323.578520546669
+WI,loss_to,`0007 Maintained wildlife opening,119.69125149196505
+WI,loss_to,`0009 Rangeland,39.67552714308049
+WI,loss_to,`0010 Developed,1285.2408332073196
+WI,loss_to,`0010 Developed,127.65419795417212
+WI,loss_to,"`0011 Cultural (business, residential, other intense human activity)",7428.08018300165
+WI,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",3299.63385500164
+WI,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",55.7264987997254
+WI,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",9037.19069239811
+WI,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",954.2921893552119
+WI,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",113.49919999856428
+WI,loss_to,`0017 Wetland,2143.977120058891
+WI,loss_to,`0017 Wetland,125.24388529308597
+WI,loss_to,`0017 Wetland,43.64734298642505
+WI,loss_to,`0020 Forest (presnfcd is null),2315367.728634164
+WI,loss_to,`0020 Forest (presnfcd is null),59199.10576926223
+WI,loss_to,`0020 Forest (presnfcd is null),19767.107496635337
+WI,loss_to,`0022 Noncensus water (presnfcd is null),358.93578395900346
+WI,loss_to,`0022 Noncensus water (presnfcd is null),288.13471688334624
+WI,loss_to,`0023 Census water (presnfcd is null),406.14460389857567
+WI,loss_to,`0023 Census water (presnfcd is null),208.87932067109918
+WI,gain_from,`0001 Agricultural land,509.876926538449
+WI,gain_from,`0002 Cropland,9324.629852359087
+WI,gain_from,`0002 Cropland,2.9997313738073514
+WI,gain_from,`0002 Cropland,96.30192300527062
+WI,gain_from,`0003  Pasture (improved through cultural practices),4009.878905254578
+WI,gain_from,`0004 Idle farmland,8295.862701200203
+WI,gain_from,`0007 Maintained wildlife opening,979.9376606402883
+WI,gain_from,`0009 Rangeland,18.976127209316402
+WI,gain_from,`0010 Developed,394.39215442003734
+WI,gain_from,"`0011 Cultural (business, residential, other intense human activity)",2725.3738383589043
+WI,gain_from,"`0011 Cultural (business, residential, other intense human activity)",107.82192342284046
+WI,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",2672.6599734896263
+WI,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",9.529123048369986
+WI,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",1.3930369089472423
+WI,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",851.0172496546313
+WI,gain_from,`0017 Wetland,3810.7372916626446
+WI,gain_from,`0017 Wetland,84.89708631298207
+WI,gain_from,`0017 Wetland,474.76803494365095
+WI,gain_from,`0020 Forest (presnfcd is null),2312527.4208275033
+WI,gain_from,`0020 Forest (presnfcd is null),61258.974528334875
+WI,gain_from,`0020 Forest (presnfcd is null),20547.54654422352
+WI,gain_from,`0022 Noncensus water (presnfcd is null),396.5575209765153
+WI,gain_from,`0022 Noncensus water (presnfcd is null),1.1074322718289535
+WI,gain_from,`0023 Census water (presnfcd is null),18.465424210750694
+WV,loss_to,`0001 Agricultural land,1246.5033314889902
+WV,loss_to,`0002 Cropland,56.148276190665754
+WV,loss_to,`0003  Pasture (improved through cultural practices),5084.645229305091
+WV,loss_to,`0004 Idle farmland,414.35419276778805
+WV,loss_to,`0010 Developed,404.92246788529616
+WV,loss_to,"`0011 Cultural (business, residential, other intense human activity)",3482.8001878103532
+WV,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",8247.18334055257
+WV,loss_to,"`0012 Rights-of-way (improved road, railway, power line)",29.706984651121353
+WV,loss_to,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",229.42884679185732
+WV,loss_to,`0020 Forest (presnfcd is null),1618478.1530099523
+WV,loss_to,`0020 Forest (presnfcd is null),44411.3881661498
+WV,loss_to,`0020 Forest (presnfcd is null),1492.1457235622634
+WV,loss_to,`0022 Noncensus water (presnfcd is null),333.7287428106236
+WV,gain_from,`0001 Agricultural land,126.05633460915737
+WV,gain_from,`0002 Cropland,1392.6264325156128
+WV,gain_from,`0003  Pasture (improved through cultural practices),4904.1279608732875
+WV,gain_from,`0004 Idle farmland,1876.8788990681353
+WV,gain_from,`0007 Maintained wildlife opening,1025.8645252614167
+WV,gain_from,`0010 Developed,3994.438315389265
+WV,gain_from,"`0011 Cultural (business, residential, other intense human activity)",1288.8055665478319
+WV,gain_from,"`0012 Rights-of-way (improved road, railway, power line)",5780.00138779261
+WV,gain_from,"`0015 Other (undeveloped beach, marsh, bog,snow, ice)",208.3142582456901
+WV,gain_from,`0020 Forest (presnfcd is null),1618478.1530099523
+WV,gain_from,`0020 Forest (presnfcd is null),44411.3881661498
+WV,gain_from,`0020 Forest (presnfcd is null),1492.1457235622634
+WV,gain_from,`0022 Noncensus water (presnfcd is null),82.17455373372452
+WV,gain_from,`0023 Census water (presnfcd is null),14.659195936207253
