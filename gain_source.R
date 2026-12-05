@@ -7,7 +7,9 @@ rd <- function(s, t, cols) fread(file.path(d, paste0(s, "_", t, ".csv")), select
 one <- function(s) {
   ev <- rd(s,"POP_EVAL",c("CN","EVALID","END_INVYR","LOCATION_NM"))
   ty <- rd(s,"POP_EVAL_TYP",c("EVAL_CN","EVAL_TYP"))
-  ev <- ev[CN %chin% ty[EVAL_TYP == "EXPCHNG", EVAL_CN]]
+  # WY has remeasured plots but no published EXPCHNG evaluation: latest EXPCURR strata, remeasured plots only
+  typ <- if (s=="WY") "EXPCURR" else "EXPCHNG"
+  ev <- ev[CN %chin% ty[EVAL_TYP == typ, EVAL_CN]]
   if (!nrow(ev)) { message("no change eval: ", s); return(NULL) }
   # statewide evaluations only: a sub-state evaluation (e.g., "Texas(East)") would drop part of the state
   if (any(!grepl("(", ev$LOCATION_NM, fixed=TRUE))) ev <- ev[!grepl("(", LOCATION_NM, fixed=TRUE)]
@@ -18,6 +20,10 @@ one <- function(s) {
   st <- rd(s,"POP_STRATUM",c("CN","EXPNS","ADJ_FACTOR_SUBP","P2POINTCNT"))
   p <- merge(pa, st, by.x="STRATUM_CN", by.y="CN")
   p <- merge(p, rd(s,"PLOT",c("CN","REMPER")), by.x="PLT_CN", by.y="CN")
+  if (s=="WY") { a0 <- sum(st$EXPNS*st$ADJ_FACTOR_SUBP*st$P2POINTCNT*(st$CN %chin% p$STRATUM_CN))
+    p <- p[!is.na(REMPER) & REMPER>0 & PLT_CN %chin% rd(s,"SUBP_COND_CHNG_MTRX","PLT_CN")$PLT_CN]
+    a1 <- sum(st$EXPNS*st$ADJ_FACTOR_SUBP*st$P2POINTCNT*(st$CN %chin% p$STRATUM_CN))
+    message("WY remeasured plots ", nrow(p), "; strata area kept ", round(a1/a0,4), "; area Mac ", round(a1/1e6,1)) }
   m <- rd(s,"SUBP_COND_CHNG_MTRX",c("PLT_CN","PREV_PLT_CN","SUBP","SUBPTYP","CONDID","PREVCOND","SUBPTYP_PROP_CHNG"))[SUBPTYP==1 & PLT_CN %chin% p$PLT_CN]
   co <- rd(s,"COND",c("PLT_CN","CONDID","COND_STATUS_CD","PRESNFCD"))
   m <- merge(m, co, by=c("PLT_CN","CONDID"))

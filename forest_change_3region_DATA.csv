@@ -1,0 +1,8 @@
+region,states,gross_loss_thousand_ac_yr,gross_gain_thousand_ac_yr,net_thousand_ac_yr,net_se,net_lo95,net_hi95,net_dev_thousand_ac_yr,net_dev_se,net_ag_thousand_ac_yr,net_ag_se,net_use_thousand_ac_yr,net_use_se
+North,24,404,469,65,20.8,24,106,-58.5,10.1,88.9,15.4,30.4,18.5
+South,13,1588,949,-638,39.6,-716,-561,-333.4,19.9,-96.2,25.8,-429.5,32.6
+West,11,703,677,-25,31.7,-88,37,-23.1,7.0,-6.8,5.7,-29.9,9.1
+New England,6,51,31,-20,6.1,-32,-9,,,,,,
+Mid-Atlantic,6,92,88,-5,9.5,-23,14,,,,,,
+North Central,12,260,350,90,17.5,56,125,,,,,,
+Conterminous US,48,2694,2096,-599,54.8,-706,-491,-415.0,23.4,-14.0,30.6,-429.0,38.5
