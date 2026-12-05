@@ -1,0 +1,49 @@
+region,var,thousand_ac,se
+South,net_dev,-274.1,18.5
+South,net_ag,-61.1,23.4
+South,gain,600.6,17.9
+South,gain_ag,358.4,15.1
+South,gain_dev,198,8.3
+South,gain_range,14.2,3.4
+South,gain_water,13,1.8
+South,gain_nocode,0,0
+West,net_dev,-23.1,7
+West,net_ag,-9.2,5.4
+West,gain,655.5,21
+West,gain_ag,12.3,2.4
+West,gain_dev,51.9,4.6
+West,gain_range,481.9,19.1
+West,gain_water,9.7,2.1
+West,gain_nocode,52.2,5
+New England,net_dev,-20.1,4.7
+New England,net_ag,6,2.7
+New England,gain,30.9,3.8
+New England,gain_ag,10.7,2.3
+New England,gain_dev,16.3,2.7
+New England,gain_range,0,0
+New England,gain_water,0.6,0.3
+New England,gain_nocode,0,0
+Mid Atlantic,net_dev,-13.7,5.9
+Mid Atlantic,net_ag,7.9,6.6
+Mid Atlantic,gain,87.5,6.9
+Mid Atlantic,gain_ag,37.7,5.1
+Mid Atlantic,gain_dev,39.7,4.1
+Mid Atlantic,gain_range,0,0
+Mid Atlantic,gain_water,1.3,0.5
+Mid Atlantic,gain_nocode,0,0
+North Central,net_dev,-24.7,6.7
+North Central,net_ag,75,13.7
+North Central,gain,350.5,13.5
+North Central,gain_ag,202.8,10.8
+North Central,gain_dev,54.8,4.4
+North Central,gain_range,20,3.4
+North Central,gain_water,9.9,1.7
+North Central,gain_nocode,0,0
+CONUS,net_dev,-355.7,22.2
+CONUS,net_ag,18.6,28.5
+CONUS,gain,1725,31.7
+CONUS,gain_ag,621.9,19.5
+CONUS,gain_dev,360.6,11.6
+CONUS,gain_range,516.1,19.7
+CONUS,gain_water,34.5,3.3
+CONUS,gain_nocode,52.2,5
