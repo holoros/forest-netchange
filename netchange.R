@@ -5,10 +5,12 @@ sts <- sub("_PLOT.csv$", "", list.files(d, "_PLOT.csv$"))
 rd <- function(s, t, cols) fread(file.path(d, paste0(s, "_", t, ".csv")), select = cols,
   colClasses = list(character = intersect(cols, c("CN","PLT_CN","PREV_PLT_CN","EVAL_CN","STRATUM_CN"))))
 one <- function(s) {
-  ev <- rd(s,"POP_EVAL",c("CN","EVALID","END_INVYR"))
+  ev <- rd(s,"POP_EVAL",c("CN","EVALID","END_INVYR","LOCATION_NM"))
   ty <- rd(s,"POP_EVAL_TYP",c("EVAL_CN","EVAL_TYP"))
   ev <- ev[CN %chin% ty[EVAL_TYP == "EXPCHNG", EVAL_CN]]
   if (!nrow(ev)) { message("no change eval: ", s); return(NULL) }
+  # statewide evaluations only: a sub-state evaluation (e.g., "Texas(East)") would drop part of the state
+  if (any(!grepl("(", ev$LOCATION_NM, fixed=TRUE))) ev <- ev[!grepl("(", LOCATION_NM, fixed=TRUE)]
   pa <- rd(s,"POP_PLOT_STRATUM_ASSGN",c("PLT_CN","STRATUM_CN","EVALID"))[EVALID %in% ev$EVALID]
   n <- merge(pa[, .N, EVALID], ev, by="EVALID")
   use <- n[order(-END_INVYR, -N)][1]
