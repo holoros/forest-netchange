@@ -39,8 +39,8 @@ box <- function(rg, i) { u <- r[region==rg & var=="net_use"]; k <- 1000*u$thousa
   tx <- function(label, y, size, face="plain", colr=ink) grid.text(label, y=y, gp=gpar(fontsize=size, fontface=face, col=colr), vp=vp)
   tx(toupper(rg), 0.91, 13, "bold"); tx(sg(k), 0.73, 22, "bold", col); tx("acres a year", 0.59, 11)
   tx(paste0("95% interval ", sg(lo), " to ", sg(hi)), 0.48, 10, colr="grey25")
-  # bound if all regrowth with no recorded earlier use came from development or farming (review/st.py: South -277, West +23 thousand ac/yr)
-  alt <- c(North="No unrecorded regrowth", South="\u2212280,000 if unrecorded regrowth counted", West="+23,000 if unrecorded regrowth counted")
+  # bound if all regrowth with no recorded earlier use came from development or farming (dash_region.csv net_use + gain_nocode: South -277, West +22 thousand ac/yr)
+  alt <- c(North="No unrecorded regrowth", South="\u2212280,000 if unrecorded regrowth counted", West="+22,000 if unrecorded regrowth counted")
   tx(alt[[rg]], 0.37, 9, "italic", "grey25")
   tx(paste0("Development ", val(rg,"net_dev")), 0.25, 11); tx(paste0("Farming ", val(rg,"net_ag")), 0.15, 11)
   tx(paste0("All forest change ", val(rg,"net")), 0.05, 11, colr="grey30") }
