@@ -1,0 +1,55 @@
+region,class,pct,se,plots,factor,outcome
+North,Lowest third,0.426826435957036,0.020292841184217,12675,Carbon in live trees,all
+North,Middle third,0.145509889042143,0.00964592407410467,12674,Carbon in live trees,all
+North,Highest third,0.150886895981609,0.00994643452844439,12674,Carbon in live trees,all
+South,Lowest third,1.23631704851954,0.02917096795653,15440,Carbon in live trees,all
+South,Middle third,0.362121500411818,0.0160092076948352,15439,Carbon in live trees,all
+South,Highest third,0.264419120488204,0.0129710803385177,15439,Carbon in live trees,all
+West,Lowest third,0.609739647843906,0.0201487950299604,14316,Carbon in live trees,all
+West,Middle third,0.089062348042402,0.00621709784219869,14316,Carbon in live trees,all
+West,Highest third,0.0574882890915771,0.00475249731851928,14316,Carbon in live trees,all
+North,Within 300 feet,0.476064402428515,0.0240594395547954,7190,Distance to road,all
+North,300 feet to half a mile,0.206870925187823,0.00962754808235425,23115,Distance to road,all
+North,Over half a mile,0.0794505466684466,0.010277033987796,7718,Distance to road,all
+South,Within 300 feet,1.10036925155806,0.0367428781832644,10107,Distance to road,all
+South,300 feet to half a mile,0.647623041145699,0.0177371093496887,28868,Distance to road,all
+South,Over half a mile,0.632155732407887,0.0344506972749392,7343,Distance to road,all
+West,Within 300 feet,0.349572732632099,0.0239513836241786,6005,Distance to road,all
+West,300 feet to half a mile,0.247059962672116,0.0124613288500526,15896,Distance to road,all
+West,Over half a mile,0.272098516906388,0.0113600105921112,21047,Distance to road,all
+North,Under a third,0.465567589000523,0.0238336587086726,8291,Landscape forest,all
+North,A third to two thirds,0.246512701457772,0.0147953319052249,10668,Landscape forest,all
+North,Over two thirds,0.11151301724685,0.00731874884710663,19063,Landscape forest,all
+South,Under a third,1.5757388782975,0.0555687842328899,5120,Landscape forest,all
+South,A third to two thirds,0.819110715369618,0.0244955488882413,17139,Landscape forest,all
+South,Over two thirds,0.381597627702224,0.0149302769383485,24059,Landscape forest,all
+West,Under a third,0.757607013399472,0.0380436953176727,4629,Landscape forest,all
+West,A third to two thirds,0.352015927857337,0.0176470831989173,10535,Landscape forest,all
+West,Over two thirds,0.12570918893651,0.00621968715326031,27784,Landscape forest,all
+North,Lowest third,0.327999862847517,0.017907027090787,12675,Carbon in live trees,devag
+North,Middle third,0.126615825874943,0.00905208913186917,12674,Carbon in live trees,devag
+North,Highest third,0.139139430113475,0.00968828761598703,12674,Carbon in live trees,devag
+South,Lowest third,0.638786398409142,0.020158354853383,15440,Carbon in live trees,devag
+South,Middle third,0.331391955883587,0.0152857787851994,15439,Carbon in live trees,devag
+South,Highest third,0.248375266267337,0.012629543418794,15439,Carbon in live trees,devag
+West,Lowest third,0.0507637316581859,0.00571141752229621,14316,Carbon in live trees,devag
+West,Middle third,0.029034833471079,0.00311992041790988,14316,Carbon in live trees,devag
+West,Highest third,0.0366157899118583,0.00388234961162909,14316,Carbon in live trees,devag
+North,Within 300 feet,0.443324485574153,0.0227741884713519,7190,Distance to road,devag
+North,300 feet to half a mile,0.166523328069831,0.00880010370977177,23115,Distance to road,devag
+North,Over half a mile,0.0373408875624728,0.00737548703523979,7718,Distance to road,devag
+South,Within 300 feet,0.832469688040565,0.0300559373788755,10107,Distance to road,devag
+South,300 feet to half a mile,0.406146429728488,0.0132807061592325,28868,Distance to road,devag
+South,Over half a mile,0.20666604604137,0.0182897354216657,7343,Distance to road,devag
+West,Within 300 feet,0.187263305565005,0.015772904969909,6005,Distance to road,devag
+West,300 feet to half a mile,0.0294208518022921,0.00335565212572814,15896,Distance to road,devag
+West,Over half a mile,0.0125361764934021,0.00257262572593042,21047,Distance to road,devag
+North,Under a third,0.387191962264164,0.0216806487552548,8291,Landscape forest,devag
+North,A third to two thirds,0.2169787325343,0.0140237947833293,10668,Landscape forest,devag
+North,Over two thirds,0.0834563598250086,0.00632638529102398,19063,Landscape forest,devag
+South,Under a third,0.873465304177053,0.0413278602689077,5120,Landscape forest,devag
+South,A third to two thirds,0.504443677000782,0.0176561416290098,17139,Landscape forest,devag
+South,Over two thirds,0.264571409723552,0.0112704511662844,24059,Landscape forest,devag
+West,Under a third,0.0641563009807532,0.0100214951827643,4629,Landscape forest,devag
+West,A third to two thirds,0.0537071633362953,0.00664174103762692,10535,Landscape forest,devag
+West,Over two thirds,0.0266163360047639,0.00212283018481688,27784,Landscape forest,devag
