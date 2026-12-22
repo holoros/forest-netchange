@@ -1,6 +1,6 @@
 # Gross and net forest land change by region, US Forest Service FIA remeasured plots (public tables; no coordinates)
 suppressMessages(library(data.table))
-d <- "/home/aaron/jobs/rd_subplot_20261101/fia"
+d <- Sys.getenv("FIA_DIR"); stopifnot(nzchar(d))
 sts <- sub("_PLOT.csv$", "", list.files(d, "_PLOT.csv$"))
 rd <- function(s, t, cols) fread(file.path(d, paste0(s, "_", t, ".csv")), select = cols,
   colClasses = list(character = intersect(cols, c("CN","PLT_CN","PREV_PLT_CN","EVAL_CN","STRATUM_CN"))))
