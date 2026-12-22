@@ -1,7 +1,7 @@
 # Independent estimator: EVALIDator-style (SUBP or MACR basis), post-stratified variance by estimation unit. Aggregates only.
 import pandas as pd, numpy as np, glob, os, sys
 from multiprocessing import Pool
-F='/home/aaron/jobs/rd_subplot_20261101/fia'; O=os.path.dirname(os.path.abspath(__file__))
+F=os.environ['FIA_DIR']; O=os.path.dirname(os.path.abspath(__file__))
 S='AL AR FL GA KY LA MS NC OK SC TN TX VA'.split(); W='AZ CA CO ID MT NV NM OR UT WA WY'.split()
 def rd(s,t,c): return pd.read_csv(f'{F}/{s}_{t}.csv',usecols=c,dtype={k:str for k in c if k.endswith('CN') and k not in()},low_memory=False)
 def one(s):

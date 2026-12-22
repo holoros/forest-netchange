@@ -1,4 +1,4 @@
-suppressMessages(library(data.table)); d<-"/home/aaron/jobs/rd_subplot_20261101/fia"
+suppressMessages(library(data.table)); d<-Sys.getenv("FIA_DIR"); stopifnot(nzchar(d))
 src<-readLines("stats6.R"); a<-grep("^x <- rbindlist",src); eval(parse(text=src[1:a]))
 reg<-list(South=c("AL","AR","FL","GA","KY","LA","MS","NC","OK","SC","TN","TX","VA"),West=c("AZ","CA","CO","ID","MT","NV","NM","OR","UT","WA","WY"))
 x[,region:=fifelse(state%in%reg$South,"South",fifelse(state%in%reg$West,"West","North"))]

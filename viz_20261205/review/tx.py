@@ -1,5 +1,5 @@
-import pandas as pd, numpy as np
-F='/home/aaron/jobs/rd_subplot_20261101/fia'
+import os, pandas as pd, numpy as np
+F=os.environ['FIA_DIR']
 e=pd.read_csv(F+'/TX_POP_EVAL.csv',dtype={'CN':str}); t=pd.read_csv(F+'/TX_POP_EVAL_TYP.csv',dtype={'EVAL_CN':str})
 print(e[e.CN.isin(t[t.EVAL_TYP=='EXPCHNG'].EVAL_CN)][['EVALID','LOCATION_NM','START_INVYR','END_INVYR']].sort_values('END_INVYR').tail(10).to_string())
 x=pd.read_pickle('plots.pkl'); x=x[x.state=='TX']

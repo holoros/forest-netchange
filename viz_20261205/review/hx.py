@@ -1,7 +1,7 @@
 # hex noise check on public fuzzed coordinates; prints aggregate shares only
-import pandas as pd, numpy as np, glob
+import os, pandas as pd, numpy as np, glob
 x=pd.read_pickle('plots.pkl')
-F='/home/aaron/jobs/rd_subplot_20261101/fia'
+F=os.environ['FIA_DIR']
 ll=pd.concat([pd.read_csv(f,usecols=['CN','LAT','LON'],dtype={'CN':str}) for f in glob.glob(F+'/*_PLOT.csv')])
 x=x.merge(ll,left_on='PLT_CN',right_on='CN')
 a=6378137;f=1/298.257222101;e=np.sqrt(2*f-f*f);r=np.pi/180
