@@ -1,7 +1,7 @@
 # Forest loss by landscape forest cover, road distance and live carbon; North, South, West. Public FIA tables only.
 suppressMessages(library(data.table)); setDTthreads(2)
 src <- readLines("../netchange_sizes_20261221/dash_sizes.R")
-d <- "/home/aaron/jobs/rd_subplot_20261101/fia"
+d <- Sys.getenv("FIA_DIR"); stopifnot(nzchar(d))
 eval(parse(text = src[grep("^sts <-", src):(grep("^reg <- list", src)-1)]))   # state list, reader
 reg <- list(South=c("AL","AR","FL","GA","KY","LA","MS","NC","OK","SC","TN","TX","VA"), West=c("AZ","CA","CO","ID","MT","NV","NM","OR","UT","WA","WY"))
 one2 <- function(s) {
