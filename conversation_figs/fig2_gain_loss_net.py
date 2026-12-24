@@ -48,8 +48,8 @@ for j, (v, lab, col) in enumerate(spec):
 x0, x1 = xc[3] + 0.46, xc[3] + 0.92
 for val, yrs in FAO:
     ax.plot([x0, x1], [val, val], color=RED, lw=2.6, ls=(0, (4, 2)), zorder=5)
-    ax.text(x1 + 0.05, val, f"FAO, all U.S.\n{yrs}\n{'+' if val > 0 else chr(8722)}{abs(val):.1f} million",
-            color=RED, fontsize=12, va="center", ha="left", linespacing=1.25)
+    ax.text(x1 + 0.05, val + (0 if val > 0 else 0.12), f"FAO, all U.S.\n{yrs}\n{'+' if val > 0 else chr(8722)}{abs(val):.1f} million",
+            color=RED, fontsize=12, va="center" if val > 0 else "top", ha="left", linespacing=1.25)
 ax.annotate("", xy=((x0 + x1) / 2, FAO[1][0] + 0.04), xytext=((x0 + x1) / 2, FAO[0][0] - 0.04),
             arrowprops=dict(arrowstyle="->", color=RED, lw=1.6), zorder=5)
 ax.axvline(3.0, color="#BDBDBD", lw=1.2, zorder=1)
